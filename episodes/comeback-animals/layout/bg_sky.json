@@ -1,0 +1,25 @@
+{
+  "source": "assets/condor/bg_sky.jpg",
+  "image": "layout/bg/bg_sky.jpg",
+  "size": [
+    1080,
+    1920
+  ],
+  "crop": [
+    943,
+    0,
+    1377,
+    2448
+  ],
+  "horizon_y": 1880,
+  "ground": [],
+  "perches": [],
+  "scale": [
+    {
+      "x": 540,
+      "y": 900,
+      "px_per_m": 320
+    }
+  ],
+  "notes": "Open blue sky with diagonal cloud streaks for soaring/flying condors. No ground surfaces."
+}

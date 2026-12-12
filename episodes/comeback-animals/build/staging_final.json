@@ -1,0 +1,9242 @@
+{
+ "format": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30.0,
+  "duration": 59.93
+ },
+ "safe_zones": {
+  "top_badge_band_y": [
+   0,
+   230
+  ],
+  "caption_center_y": 1325,
+  "caption_band_y": [
+   1280,
+   1370
+  ]
+ },
+ "shots": [
+  {
+   "shot": 1,
+   "start": 0.0,
+   "end": 2.4,
+   "words": "Scientists thought these three animals were basically already gone.",
+   "ref_mirror": "Ref Shot 1 (0.0-2.6s): Hero trio + crowd cascade + eyes pop + stamp slam",
+   "why": "Establishes all 3 heroes immediately on clean meadow grass with a punchy ALMOST GONE stamp hook.",
+   "background": {
+    "file": "layout/bg/bg_hook_meadow.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "meadow perch (y=1340)",
+     "feet_anchor": [
+      420,
+      1340
+     ],
+     "head_top_px": [
+      592,
+      792
+     ],
+     "eye_centers_px": [
+      [
+       619,
+       818
+      ]
+     ],
+     "height_m": 1.2,
+     "body_height_px": 548,
+     "size_px": [
+      692,
+      580
+     ],
+     "bbox": [
+      7,
+      777,
+      699,
+      1357
+     ],
+     "eyes": true,
+     "layer": 3,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "idle_bob",
+      "t0": 0.0,
+      "eyes_pop_t0": 1.34,
+      "eyes_word": "basically"
+     },
+     "id": "condor_hero"
+    },
+    {
+     "cast": "kestrel_perched_left.png",
+     "src": "characters/kestrel_perched_left.png",
+     "role": "hero",
+     "facing": "left",
+     "surface": "condor back",
+     "feet_anchor": [
+      320,
+      946
+     ],
+     "head_top_px": [
+      329,
+      751
+     ],
+     "eye_centers_px": [
+      [
+       335,
+       764
+      ]
+     ],
+     "height_m": 0.25,
+     "body_height_px": 195,
+     "size_px": [
+      216,
+      373
+     ],
+     "bbox": [
+      231,
+      743,
+      447,
+      1116
+     ],
+     "eyes": true,
+     "layer": 4,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "idle_bob",
+      "t0": 0.0,
+      "eyes_pop_t0": 1.34,
+      "eyes_word": "basically"
+     }
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "hero",
+     "facing": "left",
+     "surface": "meadow perch (y=1340)",
+     "feet_anchor": [
+      780,
+      1340
+     ],
+     "head_top_px": [
+      759,
+      1108
+     ],
+     "eye_centers_px": [
+      [
+       748,
+       1149
+      ]
+     ],
+     "height_m": 0.2,
+     "body_height_px": 232,
+     "size_px": [
+      368,
+      247
+     ],
+     "bbox": [
+      492,
+      1100,
+      860,
+      1347
+     ],
+     "eyes": true,
+     "layer": 4,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "idle_bob",
+      "t0": 0.0,
+      "eyes_pop_t0": 1.34,
+      "eyes_word": "basically"
+     }
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "meadow horizon/ground",
+     "feet_anchor": [
+      110,
+      885
+     ],
+     "head_top_px": [
+      74,
+      770
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 115,
+     "size_px": [
+      145,
+      122
+     ],
+     "bbox": [
+      52,
+      767,
+      197,
+      889
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 0.76,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "meadow horizon/ground",
+     "feet_anchor": [
+      215,
+      880
+     ],
+     "head_top_px": [
+      249,
+      770
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 110,
+     "size_px": [
+      139,
+      116
+     ],
+     "bbox": [
+      132,
+      767,
+      271,
+      883
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 0.8200000000000001,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "meadow horizon/ground",
+     "feet_anchor": [
+      480,
+      880
+     ],
+     "head_top_px": [
+      447,
+      775
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 105,
+     "size_px": [
+      133,
+      111
+     ],
+     "bbox": [
+      427,
+      772,
+      560,
+      883
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 0.88,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "meadow horizon/ground",
+     "feet_anchor": [
+      730,
+      880
+     ],
+     "head_top_px": [
+      764,
+      772
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 108,
+     "size_px": [
+      136,
+      114
+     ],
+     "bbox": [
+      649,
+      769,
+      785,
+      883
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 0.94,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "meadow horizon/ground",
+     "feet_anchor": [
+      850,
+      885
+     ],
+     "head_top_px": [
+      815,
+      773
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 112,
+     "size_px": [
+      141,
+      119
+     ],
+     "bbox": [
+      793,
+      770,
+      934,
+      889
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 1.0,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "meadow horizon/ground",
+     "feet_anchor": [
+      955,
+      895
+     ],
+     "head_top_px": [
+      992,
+      777
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 118,
+     "size_px": [
+      149,
+      125
+     ],
+     "bbox": [
+      866,
+      774,
+      1015,
+      899
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 1.06,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_perched_left.png",
+     "src": "characters/kestrel_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "meadow horizon/ground",
+     "feet_anchor": [
+      140,
+      1140
+     ],
+     "head_top_px": [
+      143,
+      1070
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 70,
+     "size_px": [
+      77,
+      134
+     ],
+     "bbox": [
+      108,
+      1067,
+      185,
+      1201
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 1.12,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_perched_right.png",
+     "src": "characters/kestrel_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "meadow horizon/ground",
+     "feet_anchor": [
+      960,
+      1140
+     ],
+     "head_top_px": [
+      956,
+      1068
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 72,
+     "size_px": [
+      80,
+      138
+     ],
+     "bbox": [
+      913,
+      1065,
+      993,
+      1203
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 1.18,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "meadow horizon/ground",
+     "feet_anchor": [
+      830,
+      1140
+     ],
+     "head_top_px": [
+      823,
+      1055
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 85,
+     "size_px": [
+      135,
+      90
+     ],
+     "bbox": [
+      725,
+      1052,
+      860,
+      1142
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 1.24,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    }
+   ],
+   "props": [
+    {
+     "name": "wooden_rubber_stamp",
+     "bbox": [
+      310,
+      220,
+      770,
+      560
+     ],
+     "layer": 5,
+     "motion": {
+      "fn": "stamp_slam",
+      "t0": 1.92,
+      "word": "gone"
+     },
+     "src": "build/props/wooden_rubber_stamp.png"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ink_stamp",
+     "text": "ALMOST GONE",
+     "bbox": [
+      240,
+      420,
+      840,
+      620
+     ],
+     "tilt_deg": -6,
+     "t0": 2.17,
+     "word": "gone"
+    }
+   ],
+   "transition_out": "fast 2D zoom/slide cut at 2.40s",
+   "ground": [
+    [
+     [
+      0,
+      880
+     ],
+     [
+      1080,
+      880
+     ],
+     [
+      1080,
+      1920
+     ],
+     [
+      0,
+      1920
+     ]
+    ],
+    [
+     [
+      0,
+      1140
+     ],
+     [
+      1080,
+      1140
+     ]
+    ],
+    [
+     [
+      0,
+      1440
+     ],
+     [
+      1080,
+      1440
+     ]
+    ],
+    [
+     [
+      200,
+      1016
+     ],
+     [
+      320,
+      942
+     ],
+     [
+      440,
+      902
+     ]
+    ]
+   ],
+   "perches": [
+    [
+     360,
+     1340
+    ],
+    [
+     740,
+     1460
+    ],
+    [
+     540,
+     1280
+    ],
+    [
+     220,
+     1160
+    ],
+    [
+     860,
+     1180
+    ],
+    [
+     420,
+     1340
+    ],
+    [
+     780,
+     1340
+    ]
+   ],
+   "ref_t": 2.55,
+   "still_t": 2.35
+  },
+  {
+   "shot": 2,
+   "start": 2.4,
+   "end": 3.6,
+   "words": "First, the California condor,",
+   "ref_mirror": "Ref Shot 2 (2.6-4.2s): #1 badge + slide-in from left + pink name tag",
+   "why": "Introduces Story #1 cleanly on the canyon's main hero ledge.",
+   "background": {
+    "file": "layout/bg/bg_canyon.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "canyon hero ledge (y=1075)",
+     "feet_anchor": [
+      540,
+      1080
+     ],
+     "head_top_px": [
+      733,
+      464
+     ],
+     "eye_centers_px": [
+      [
+       745,
+       500
+      ]
+     ],
+     "height_m": 1.2,
+     "layout_px_per_m": 380,
+     "hero_boost": 1.35,
+     "body_height_px": 616,
+     "size_px": [
+      778,
+      652
+     ],
+     "bbox": [
+      75,
+      447,
+      853,
+      1099
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "slide_in",
+      "t0": 2.4,
+      "duration": 0.45,
+      "word": "First",
+      "p0": [
+       -420,
+       1080
+      ],
+      "p1": [
+       540,
+       1080
+      ],
+      "then": "idle_bob"
+     },
+     "note": "1.35x hero boost on main canyon ledge"
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "story_badge",
+     "text": "#1",
+     "bbox": [
+      60,
+      70,
+      200,
+      210
+     ],
+     "t0": 2.4,
+     "word": "First",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    },
+    {
+     "type": "name_tag",
+     "text": "CALIFORNIA CONDOR",
+     "bbox": [
+      180,
+      310,
+      900,
+      395
+     ],
+     "t0": 3.04,
+     "word": "condor",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 3.60s",
+   "ref_t": 4.0
+  },
+  {
+   "shot": 3,
+   "start": 3.6,
+   "end": 6.44,
+   "words": "North America's largest flying bird, with a nearly 10-foot wingspan.",
+   "ref_mirror": "Ref Shot 3/9: Open sky scale reveal + callout bar",
+   "why": "Shows the condor's massive 10-foot wingspan in open sky with a clear measurement bar.",
+   "background": {
+    "file": "layout/bg/bg_sky.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "camera_2d",
+     "t0": 3.6,
+     "duration": 2.84,
+     "pan0": [
+      0,
+      0
+     ],
+     "pan1": [
+      -35,
+      0
+     ],
+     "mode": "ease_in_out"
+    }
+   },
+   "elements": [
+    {
+     "cast": "condor_flying_right.png",
+     "src": "characters/condor_flying_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "open sky (flying)",
+     "feet_anchor": [
+      540,
+      1220
+     ],
+     "head_top_px": [
+      447,
+      727
+     ],
+     "eye_centers_px": [
+      [
+       494,
+       870
+      ]
+     ],
+     "height_m": 2.8,
+     "layout_px_per_m": 320,
+     "hero_boost": 0.55,
+     "body_height_px": 493,
+     "size_px": [
+      418,
+      809
+     ],
+     "bbox": [
+      201,
+      427,
+      619,
+      1236
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "slide_in",
+      "t0": 3.6,
+      "duration": 0.48,
+      "word": "North",
+      "p0": [
+       -350,
+       1220
+      ],
+      "p1": [
+       540,
+       1220
+      ],
+      "then": "idle_bob"
+     },
+     "note": "0.55x scale so full 2.8m vertical wingspan fits cleanly between measure bar and captions",
+     "airborne": true
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "callout_badge",
+     "text": "~9.5 FT WINGSPAN",
+     "bbox": [
+      290,
+      210,
+      790,
+      310
+     ],
+     "t0": 5.34,
+     "word": "10-foot",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    },
+    {
+     "type": "measure_bar",
+     "text": "",
+     "bbox": [
+      180,
+      340,
+      900,
+      375
+     ],
+     "t0": 5.34,
+     "word": "10-foot",
+     "motion": {
+      "fn": "line_reveal",
+      "duration": 0.48
+     }
+    }
+   ],
+   "transition_out": "hard cut at 6.44s",
+   "ref_t": 15.6
+  },
+  {
+   "shot": 4,
+   "start": 6.44,
+   "end": 8.9,
+   "words": "By 1982, only 22 remained in the wild.",
+   "ref_mirror": "Ref Shot 4 (5.2-8.4s): Darkened BG + year + 22 count",
+   "why": "Darkened canyon scrim turns the 22 condors into a crystal-clear population infographic.",
+   "background": {
+    "file": "layout/bg/bg_canyon.jpg",
+    "treatment": "darkened_55",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      150,
+      560
+     ],
+     "head_top_px": [
+      120,
+      465
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      102,
+      462,
+      222,
+      563
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.54,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      306,
+      560
+     ],
+     "head_top_px": [
+      276,
+      465
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      258,
+      462,
+      378,
+      563
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.57,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      462,
+      560
+     ],
+     "head_top_px": [
+      432,
+      465
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      414,
+      462,
+      534,
+      563
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.6,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      618,
+      560
+     ],
+     "head_top_px": [
+      588,
+      465
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      570,
+      462,
+      690,
+      563
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.63,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      774,
+      560
+     ],
+     "head_top_px": [
+      744,
+      465
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      726,
+      462,
+      846,
+      563
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.66,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      930,
+      560
+     ],
+     "head_top_px": [
+      900,
+      465
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      882,
+      462,
+      1002,
+      563
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.69,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      150,
+      730
+     ],
+     "head_top_px": [
+      120,
+      635
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      102,
+      632,
+      222,
+      733
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.72,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      306,
+      730
+     ],
+     "head_top_px": [
+      276,
+      635
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      258,
+      632,
+      378,
+      733
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.75,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      462,
+      730
+     ],
+     "head_top_px": [
+      432,
+      635
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      414,
+      632,
+      534,
+      733
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.78,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      618,
+      730
+     ],
+     "head_top_px": [
+      588,
+      635
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      570,
+      632,
+      690,
+      733
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.8100000000000005,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      774,
+      730
+     ],
+     "head_top_px": [
+      744,
+      635
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      726,
+      632,
+      846,
+      733
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.84,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      930,
+      730
+     ],
+     "head_top_px": [
+      900,
+      635
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      882,
+      632,
+      1002,
+      733
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.87,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      150,
+      900
+     ],
+     "head_top_px": [
+      120,
+      805
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      102,
+      802,
+      222,
+      903
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.9,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      306,
+      900
+     ],
+     "head_top_px": [
+      276,
+      805
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      258,
+      802,
+      378,
+      903
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.93,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      462,
+      900
+     ],
+     "head_top_px": [
+      432,
+      805
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      414,
+      802,
+      534,
+      903
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.96,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      618,
+      900
+     ],
+     "head_top_px": [
+      588,
+      805
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      570,
+      802,
+      690,
+      903
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 6.99,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      774,
+      900
+     ],
+     "head_top_px": [
+      744,
+      805
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      726,
+      802,
+      846,
+      903
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 7.02,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      930,
+      900
+     ],
+     "head_top_px": [
+      900,
+      805
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      882,
+      802,
+      1002,
+      903
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 7.05,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      306,
+      1070
+     ],
+     "head_top_px": [
+      276,
+      975
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      258,
+      972,
+      378,
+      1073
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 7.08,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      462,
+      1070
+     ],
+     "head_top_px": [
+      432,
+      975
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      414,
+      972,
+      534,
+      1073
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 7.11,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      618,
+      1070
+     ],
+     "head_top_px": [
+      588,
+      975
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      570,
+      972,
+      690,
+      1073
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 7.14,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened canyon grid",
+     "feet_anchor": [
+      774,
+      1070
+     ],
+     "head_top_px": [
+      744,
+      975
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      726,
+      972,
+      846,
+      1073
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 7.17,
+      "duration": 0.16,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "year_label",
+     "text": "1982",
+     "bbox": [
+      390,
+      100,
+      690,
+      190
+     ],
+     "t0": 6.54,
+     "word": "1982",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    },
+    {
+     "type": "counter_badge",
+     "text": "22 LEFT",
+     "bbox": [
+      330,
+      210,
+      750,
+      320
+     ],
+     "t0": 7.6,
+     "word": "22",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 8.90s",
+   "ref_t": 8.1
+  },
+  {
+   "shot": 5,
+   "start": 8.9,
+   "end": 11.54,
+   "words": "In 1987, biologists captured the last wild condor,",
+   "ref_mirror": "Ref Shot 5/6: 1987 capture beat + ? reaction",
+   "why": "Uses a clean capture-net prop (no human faces/biologist blob) to show the 1987 rescue.",
+   "background": {
+    "file": "layout/bg/bg_canyon.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "camera_2d",
+     "t0": 8.9,
+     "duration": 0.35,
+     "zoom0": 1.0,
+     "zoom1": 1.08
+    }
+   },
+   "elements": [
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "canyon hero ledge (y=1075)",
+     "feet_anchor": [
+      430,
+      1075
+     ],
+     "head_top_px": [
+      601,
+      528
+     ],
+     "eye_centers_px": [
+      [
+       628,
+       554
+      ]
+     ],
+     "height_m": 1.2,
+     "body_height_px": 547,
+     "size_px": [
+      691,
+      579
+     ],
+     "bbox": [
+      17,
+      513,
+      708,
+      1092
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "idle_bob",
+      "t0": 8.9,
+      "look_right_t0": 10.0,
+      "word": "captured"
+     }
+    }
+   ],
+   "props": [
+    {
+     "name": "capture_net.png",
+     "src": "build/props/capture_net.png",
+     "bbox": [
+      580,
+      500,
+      1140,
+      968
+     ],
+     "edge_cut": true,
+     "layer": 3,
+     "motion": {
+      "fn": "slide_in",
+      "t0": 9.76,
+      "duration": 0.44,
+      "word": "biologists",
+      "p0": [
+       1160,
+       500
+      ],
+      "p1": [
+       580,
+       500
+      ]
+     }
+    }
+   ],
+   "graphics": [
+    {
+     "type": "year_label",
+     "text": "1987",
+     "bbox": [
+      390,
+      100,
+      690,
+      190
+     ],
+     "t0": 8.98,
+     "word": "1987",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    },
+    {
+     "type": "question_mark",
+     "text": "?",
+     "bbox": [
+      300,
+      410,
+      400,
+      510
+     ],
+     "t0": 10.0,
+     "word": "captured",
+     "motion": {
+      "fn": "marker_pop"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 11.54s",
+   "ref_t": 10.3
+  },
+  {
+   "shot": 6,
+   "start": 11.54,
+   "end": 13.1,
+   "words": "leaving just 27 in zoos.",
+   "ref_mirror": "Ref Shot 8 (12.1-14.2s): Enclosure hero + crowd + counter badge",
+   "why": "Places the 27 captive condors squarely on the aviary boulder perches.",
+   "background": {
+    "file": "layout/bg/bg_aviary.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "hero",
+     "facing": "left",
+     "surface": "aviary boulder peak (y=740)",
+     "feet_anchor": [
+      520,
+      760
+     ],
+     "head_top_px": [
+      386,
+      332
+     ],
+     "eye_centers_px": [
+      [
+       378,
+       357
+      ]
+     ],
+     "height_m": 1.2,
+     "layout_px_per_m": 420,
+     "hero_boost": 0.85,
+     "body_height_px": 428,
+     "size_px": [
+      541,
+      453
+     ],
+     "bbox": [
+      303,
+      320,
+      844,
+      773
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 11.54,
+      "word": "leaving"
+     },
+     "note": "Hero condor on boulder peak (0.85x to clear top badge)"
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "aviary boulder perches",
+     "feet_anchor": [
+      380,
+      800
+     ],
+     "head_top_px": [
+      314,
+      590
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 210,
+     "size_px": [
+      265,
+      222
+     ],
+     "bbox": [
+      273,
+      584,
+      538,
+      806
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 11.88,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "aviary boulder perches",
+     "feet_anchor": [
+      660,
+      765
+     ],
+     "head_top_px": [
+      723,
+      565
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 200,
+     "size_px": [
+      253,
+      212
+     ],
+     "bbox": [
+      509,
+      560,
+      762,
+      772
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 11.940000000000001,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "aviary boulder perches",
+     "feet_anchor": [
+      820,
+      860
+     ],
+     "head_top_px": [
+      751,
+      640
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 220,
+     "size_px": [
+      278,
+      233
+     ],
+     "bbox": [
+      708,
+      634,
+      986,
+      867
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 12.0,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "aviary boulder perches",
+     "feet_anchor": [
+      220,
+      1030
+     ],
+     "head_top_px": [
+      294,
+      795
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 235,
+     "size_px": [
+      297,
+      249
+     ],
+     "bbox": [
+      43,
+      789,
+      340,
+      1038
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 12.06,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "aviary boulder perches",
+     "feet_anchor": [
+      920,
+      920
+     ],
+     "head_top_px": [
+      854,
+      710
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 210,
+     "size_px": [
+      265,
+      222
+     ],
+     "bbox": [
+      813,
+      704,
+      1078,
+      926
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 12.120000000000001,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "aviary boulder perches",
+     "feet_anchor": [
+      180,
+      1060
+     ],
+     "head_top_px": [
+      248,
+      845
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 215,
+     "size_px": [
+      272,
+      227
+     ],
+     "bbox": [
+      18,
+      839,
+      290,
+      1066
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 12.180000000000001,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "counter_badge",
+     "text": "27 IN CAPTIVITY",
+     "bbox": [
+      300,
+      120,
+      780,
+      230
+     ],
+     "t0": 11.88,
+     "word": "27",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 13.10s",
+   "ref_t": 13.9
+  },
+  {
+   "shot": 7,
+   "start": 13.1,
+   "end": 15.82,
+   "words": "To stop chicks bonding with humans, keepers fed them with condor hand puppets.",
+   "ref_mirror": "Ref Shot 19 (29.2-32.0s): Blurred BG + foreground feeding prop + hearts",
+   "why": "Blurred aviary isolates the chick and puppet arm; uses condor_puppet_arm.png cleanly.",
+   "background": {
+    "file": "layout/bg/bg_aviary.jpg",
+    "treatment": "blurred_6px",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "condor_chick_left.png",
+     "src": "characters/condor_chick_left.png",
+     "role": "hero",
+     "facing": "left",
+     "surface": "aviary boulder perch [745, 853]",
+     "feet_anchor": [
+      745,
+      853
+     ],
+     "head_top_px": [
+      597,
+      420
+     ],
+     "eye_centers_px": [
+      [
+       644,
+       459
+      ]
+     ],
+     "height_m": 0.45,
+     "body_height_px": 380,
+     "size_px": [
+      379,
+      410
+     ],
+     "bbox": [
+      490,
+      460,
+      869,
+      870
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "idle_bob",
+      "t0": 13.1
+     }
+    },
+    {
+     "cast": "condor_puppet_arm.png",
+     "src": "characters/condor_puppet_arm.png",
+     "role": "prop",
+     "facing": "right",
+     "surface": "reaching from left edge",
+     "feet_anchor": [
+      16,
+      887
+     ],
+     "head_top_px": [
+      448,
+      432
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.65,
+     "body_height_px": 455,
+     "size_px": [
+      667,
+      476
+     ],
+     "bbox": [
+      -109,
+      422,
+      558,
+      898
+     ],
+     "eyes": false,
+     "layer": 3,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "slide_in",
+      "t0": 14.86,
+      "duration": 0.34,
+      "word": "condor",
+      "p0": [
+       -540,
+       887
+      ],
+      "p1": [
+       16,
+       887
+      ],
+      "then": "lunge_offset"
+     },
+     "note": "Puppet arm feeding chick",
+     "edge_cut": true
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "name_tag",
+     "text": "CONDOR HAND PUPPET",
+     "bbox": [
+      210,
+      120,
+      870,
+      210
+     ],
+     "t0": 14.86,
+     "word": "condor",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    },
+    {
+     "type": "floating_hearts",
+     "text": "♥",
+     "bbox": [
+      470,
+      400,
+      610,
+      560
+     ],
+     "t0": 15.24,
+     "word": "puppets",
+     "motion": {
+      "fn": "floating_heart"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 15.82s",
+   "perches": [
+    [
+     745,
+     853
+    ]
+   ],
+   "ref_t": 31.6
+  },
+  {
+   "shot": 8,
+   "start": 15.82,
+   "end": 17.52,
+   "words": "Today, over 600 condors exist,",
+   "ref_mirror": "Ref Shot 8/31: Wide comeback + rolling counter + crowd",
+   "why": "Wide canyon fills with condors on every ledge as the counter rolls up to 607.",
+   "background": {
+    "file": "layout/bg/bg_canyon.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "canyon hero ledge (y=1075)",
+     "feet_anchor": [
+      540,
+      1075
+     ],
+     "head_top_px": [
+      697,
+      573
+     ],
+     "eye_centers_px": [
+      [
+       707,
+       602
+      ]
+     ],
+     "height_m": 1.2,
+     "layout_px_per_m": 380,
+     "hero_boost": 1.1,
+     "body_height_px": 502,
+     "size_px": [
+      634,
+      531
+     ],
+     "bbox": [
+      161,
+      559,
+      795,
+      1090
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "idle_bob",
+      "t0": 15.82
+     },
+     "note": "Hero condor center ledge"
+    },
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "canyon ledges",
+     "feet_anchor": [
+      130,
+      272
+     ],
+     "head_top_px": [
+      159,
+      177
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      58,
+      174,
+      178,
+      275
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 15.97,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "canyon ledges",
+     "feet_anchor": [
+      280,
+      285
+     ],
+     "head_top_px": [
+      250,
+      190
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      232,
+      187,
+      352,
+      288
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 16.05,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "canyon ledges",
+     "feet_anchor": [
+      630,
+      315
+     ],
+     "head_top_px": [
+      659,
+      220
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 95,
+     "size_px": [
+      120,
+      101
+     ],
+     "bbox": [
+      558,
+      217,
+      678,
+      318
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 16.13,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "canyon ledges",
+     "feet_anchor": [
+      240,
+      664
+     ],
+     "head_top_px": [
+      171,
+      444
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 220,
+     "size_px": [
+      278,
+      233
+     ],
+     "bbox": [
+      128,
+      438,
+      406,
+      671
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 16.21,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "canyon ledges",
+     "feet_anchor": [
+      430,
+      641
+     ],
+     "head_top_px": [
+      499,
+      421
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 220,
+     "size_px": [
+      278,
+      233
+     ],
+     "bbox": [
+      264,
+      415,
+      542,
+      648
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 16.29,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "canyon ledges",
+     "feet_anchor": [
+      180,
+      1100
+     ],
+     "head_top_px": [
+      93,
+      825
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 275,
+     "size_px": [
+      347,
+      291
+     ],
+     "bbox": [
+      40,
+      817,
+      387,
+      1108
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 16.37,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_right.png",
+     "src": "characters/condor_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "canyon ledges",
+     "feet_anchor": [
+      830,
+      1125
+     ],
+     "head_top_px": [
+      917,
+      850
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 275,
+     "size_px": [
+      347,
+      291
+     ],
+     "bbox": [
+      623,
+      842,
+      970,
+      1133
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 16.45,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "condor_perched_left.png",
+     "src": "characters/condor_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "canyon ledges",
+     "feet_anchor": [
+      240,
+      1815
+     ],
+     "head_top_px": [
+      150,
+      1530
+     ],
+     "eye_centers_px": [],
+     "height_m": 1.2,
+     "body_height_px": 285,
+     "size_px": [
+      360,
+      302
+     ],
+     "bbox": [
+      95,
+      1522,
+      455,
+      1824
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 16.53,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "counter_badge",
+     "text": "607 TOTAL",
+     "bbox": [
+      330,
+      120,
+      750,
+      230
+     ],
+     "t0": 16.36,
+     "word": "600",
+     "motion": {
+      "fn": "counter_value",
+      "start_val": 0,
+      "end_val": 607,
+      "t1": 17.22
+     }
+    }
+   ],
+   "transition_out": "hard cut at 17.52s",
+   "ref_t": 13.9
+  },
+  {
+   "shot": 9,
+   "start": 17.52,
+   "end": 18.96,
+   "words": "with nearly 400 soaring free.",
+   "ref_mirror": "Ref Shot 31/32: Soaring freedom + counter badge",
+   "why": "Flock of soaring condors in open sky pays off the first story.",
+   "background": {
+    "file": "layout/bg/bg_sky.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "camera_2d",
+     "t0": 17.52,
+     "duration": 1.44,
+     "zoom0": 1.0,
+     "zoom1": 1.05
+    }
+   },
+   "elements": [
+    {
+     "cast": "condor_flying_right.png",
+     "src": "characters/condor_flying_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "open sky",
+     "feet_anchor": [
+      540,
+      1200
+     ],
+     "head_top_px": [
+      455,
+      752
+     ],
+     "eye_centers_px": [
+      [
+       498,
+       881
+      ]
+     ],
+     "height_m": 2.8,
+     "layout_px_per_m": 320,
+     "hero_boost": 0.5,
+     "body_height_px": 448,
+     "size_px": [
+      380,
+      735
+     ],
+     "bbox": [
+      232,
+      479,
+      612,
+      1214
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "idle_bob",
+      "t0": 17.52
+     },
+     "note": "0.50x hero flying condor clear of badge and captions",
+     "airborne": true
+    },
+    {
+     "cast": "condor_flying_left.png",
+     "src": "characters/condor_flying_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "open sky",
+     "feet_anchor": [
+      160,
+      420
+     ],
+     "head_top_px": [
+      188,
+      270
+     ],
+     "eye_centers_px": [],
+     "height_m": 2.8,
+     "body_height_px": 150,
+     "size_px": [
+      127,
+      246
+     ],
+     "bbox": [
+      136,
+      179,
+      263,
+      425
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 17.52,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "condor_flying_right.png",
+     "src": "characters/condor_flying_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "open sky",
+     "feet_anchor": [
+      360,
+      380
+     ],
+     "head_top_px": [
+      332,
+      235
+     ],
+     "eye_centers_px": [],
+     "height_m": 2.8,
+     "body_height_px": 145,
+     "size_px": [
+      123,
+      238
+     ],
+     "bbox": [
+      260,
+      147,
+      383,
+      385
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 17.57,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "condor_flying_left.png",
+     "src": "characters/condor_flying_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "open sky",
+     "feet_anchor": [
+      720,
+      410
+     ],
+     "head_top_px": [
+      748,
+      260
+     ],
+     "eye_centers_px": [],
+     "height_m": 2.8,
+     "body_height_px": 150,
+     "size_px": [
+      127,
+      246
+     ],
+     "bbox": [
+      696,
+      169,
+      823,
+      415
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 17.62,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "condor_flying_right.png",
+     "src": "characters/condor_flying_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "open sky",
+     "feet_anchor": [
+      910,
+      480
+     ],
+     "head_top_px": [
+      880,
+      325
+     ],
+     "eye_centers_px": [],
+     "height_m": 2.8,
+     "body_height_px": 155,
+     "size_px": [
+      132,
+      254
+     ],
+     "bbox": [
+      803,
+      231,
+      935,
+      485
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 17.669999999999998,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "condor_flying_left.png",
+     "src": "characters/condor_flying_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "open sky",
+     "feet_anchor": [
+      180,
+      660
+     ],
+     "head_top_px": [
+      212,
+      495
+     ],
+     "eye_centers_px": [],
+     "height_m": 2.8,
+     "body_height_px": 165,
+     "size_px": [
+      140,
+      271
+     ],
+     "bbox": [
+      154,
+      394,
+      294,
+      665
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 17.72,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "condor_flying_right.png",
+     "src": "characters/condor_flying_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "open sky",
+     "feet_anchor": [
+      880,
+      720
+     ],
+     "head_top_px": [
+      848,
+      550
+     ],
+     "eye_centers_px": [],
+     "height_m": 2.8,
+     "body_height_px": 170,
+     "size_px": [
+      144,
+      279
+     ],
+     "bbox": [
+      763,
+      446,
+      907,
+      725
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 17.77,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "condor_flying_left.png",
+     "src": "characters/condor_flying_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "open sky",
+     "feet_anchor": [
+      220,
+      1020
+     ],
+     "head_top_px": [
+      250,
+      860
+     ],
+     "eye_centers_px": [],
+     "height_m": 2.8,
+     "body_height_px": 160,
+     "size_px": [
+      136,
+      262
+     ],
+     "bbox": [
+      194,
+      763,
+      330,
+      1025
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 17.82,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "condor_flying_right.png",
+     "src": "characters/condor_flying_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "open sky",
+     "feet_anchor": [
+      840,
+      1060
+     ],
+     "head_top_px": [
+      810,
+      900
+     ],
+     "eye_centers_px": [],
+     "height_m": 2.8,
+     "body_height_px": 160,
+     "size_px": [
+      136,
+      262
+     ],
+     "bbox": [
+      730,
+      803,
+      866,
+      1065
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 17.87,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "counter_badge",
+     "text": "392 IN THE WILD",
+     "bbox": [
+      220,
+      120,
+      860,
+      230
+     ],
+     "t0": 17.82,
+     "word": "400",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 18.96s",
+   "ref_t": 57.1
+  },
+  {
+   "shot": 10,
+   "start": 18.96,
+   "end": 20.96,
+   "words": "The black-footed ferret had an even wilder comeback.",
+   "ref_mirror": "Ref Shot 2 (2.6-4.2s): #2 badge + slide-in + name tag",
+   "why": "Places ferret at y=1650 (2.0x boost) so its head sits cleanly below the caption at y=1325.",
+   "background": {
+    "file": "layout/bg/bg_prairie.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    },
+    "bg_zoom": {
+     "scale": 1.65,
+     "anchor": "bottom"
+    }
+   },
+   "elements": [
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "zoomed prairie ground (y=1260)",
+     "feet_anchor": [
+      540,
+      1260
+     ],
+     "head_top_px": [
+      570,
+      920
+     ],
+     "eye_centers_px": [
+      [
+       586,
+       981
+      ]
+     ],
+     "height_m": 0.2,
+     "body_height_px": 340,
+     "size_px": [
+      539,
+      362
+     ],
+     "bbox": [
+      423,
+      909,
+      962,
+      1271
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "slide_in",
+      "t0": 19.04,
+      "duration": 0.38,
+      "word": "black-footed",
+      "p0": [
+       -260,
+       1260
+      ],
+      "p1": [
+       540,
+       1260
+      ],
+      "then": "hop_offset",
+      "hop_t0": 20.06
+     }
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "story_badge",
+     "text": "#2",
+     "bbox": [
+      60,
+      70,
+      200,
+      210
+     ],
+     "t0": 18.96,
+     "word": "The",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    },
+    {
+     "type": "name_tag",
+     "text": "BLACK-FOOTED FERRET",
+     "bbox": [
+      160,
+      760,
+      920,
+      845
+     ],
+     "t0": 19.42,
+     "word": "ferret",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 20.96s",
+   "ground": [
+    [
+     [
+      -351,
+      616
+     ],
+     [
+      1431,
+      616
+     ],
+     [
+      1431,
+      1920
+     ],
+     [
+      -351,
+      1920
+     ]
+    ],
+    [
+     [
+      -351,
+      831
+     ],
+     [
+      1431,
+      831
+     ]
+    ],
+    [
+     [
+      -351,
+      1260
+     ],
+     [
+      1431,
+      1260
+     ]
+    ]
+   ],
+   "perches": [
+    [
+     540,
+     963
+    ],
+    [
+     177,
+     897
+    ],
+    [
+     903,
+     930
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     45,
+     1194
+    ],
+    [
+     1035,
+     1194
+    ]
+   ],
+   "px_per_m_zoomed": [
+    {
+     "x": 540,
+     "y": 666,
+     "px_per_m": 99
+    },
+    {
+     "x": 540,
+     "y": 963,
+     "px_per_m": 429
+    },
+    {
+     "x": 540,
+     "y": 1392,
+     "px_per_m": 1072
+    }
+   ],
+   "ref_t": 4.0
+  },
+  {
+   "shot": 11,
+   "start": 20.96,
+   "end": 23.54,
+   "words": "Declared extinct twice, they vanished until 1981,",
+   "ref_mirror": "Ref Shot 14: Darkened BG + Red X markers + year",
+   "why": "Ferret peeks from the real burrow lip before vanishing under two Red X stamps.",
+   "background": {
+    "file": "layout/bg/bg_burrows.jpg",
+    "treatment": "darkened_40",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "ferret_peeking_left.png",
+     "src": "characters/ferret_peeking_left.png",
+     "role": "hero",
+     "facing": "left",
+     "surface": "burrow lower lip (y=1110)",
+     "feet_anchor": [
+      520,
+      1110
+     ],
+     "head_top_px": [
+      207,
+      867
+     ],
+     "eye_centers_px": [
+      [
+       185,
+       891
+      ]
+     ],
+     "height_m": 0.18,
+     "layout_px_per_m": 1350,
+     "hero_boost": 1.0,
+     "body_height_px": 243,
+     "size_px": [
+      600,
+      271
+     ],
+     "bbox": [
+      127,
+      851,
+      727,
+      1122
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "idle_bob",
+      "t0": 20.96,
+      "vanish_t0": 22.26,
+      "word": "vanished"
+     },
+     "note": "1.0x natural burrow scale"
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "red_x",
+     "text": "X",
+     "bbox": [
+      350,
+      830,
+      470,
+      950
+     ],
+     "t0": 21.22,
+     "word": "extinct",
+     "motion": {
+      "fn": "marker_pop"
+     }
+    },
+    {
+     "type": "red_x",
+     "text": "X",
+     "bbox": [
+      550,
+      830,
+      670,
+      950
+     ],
+     "t0": 21.46,
+     "word": "twice",
+     "motion": {
+      "fn": "marker_pop"
+     }
+    },
+    {
+     "type": "year_label",
+     "text": "1981",
+     "bbox": [
+      390,
+      120,
+      690,
+      210
+     ],
+     "t0": 22.74,
+     "word": "1981",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 23.54s",
+   "ref_t": 22.8
+  },
+  {
+   "shot": 12,
+   "start": 23.54,
+   "end": 25.42,
+   "words": "when a Wyoming ranch dog named Shep carried one home.",
+   "ref_mirror": "Ref Shot 12 (17.7-19.2s): Scurrying/trotting across foreground",
+   "why": "Shep trots across the ranch yard below caption height carrying a ferret in his mouth.",
+   "background": {
+    "file": "layout/bg/bg_ranch.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    },
+    "bg_zoom": {
+     "scale": 2.4,
+     "anchor": "bottom"
+    }
+   },
+   "elements": [
+    {
+     "cast": "dog_walking_right.png",
+     "src": "characters/dog_walking_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "zoomed ranch yard (y=1220)",
+     "feet_anchor": [
+      520,
+      1220
+     ],
+     "head_top_px": [
+      635,
+      840
+     ],
+     "eye_centers_px": [
+      [
+       639,
+       914
+      ]
+     ],
+     "height_m": 0.55,
+     "body_height_px": 380,
+     "size_px": [
+      569,
+      401
+     ],
+     "bbox": [
+      135,
+      832,
+      704,
+      1233
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "slide_in",
+      "t0": 23.96,
+      "duration": 1.3,
+      "word": "ranch",
+      "p0": [
+       160,
+       1220
+      ],
+      "p1": [
+       520,
+       1220
+      ],
+      "with": "hop_offset"
+     },
+     "id": "shep"
+    },
+    {
+     "cast": "ferret_walking_right.png",
+     "src": "characters/ferret_walking_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "held in Shep's mouth",
+     "feet_anchor": [
+      715,
+      1025
+     ],
+     "head_top_px": [
+      823,
+      930
+     ],
+     "eye_centers_px": [
+      [
+       825,
+       944
+      ]
+     ],
+     "height_m": 0.15,
+     "body_height_px": 95,
+     "size_px": [
+      283,
+      126
+     ],
+     "bbox": [
+      575,
+      912,
+      858,
+      1038
+     ],
+     "eyes": true,
+     "layer": 3,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "slide_in",
+      "t0": 23.96,
+      "duration": 1.3,
+      "word": "ranch",
+      "p0": [
+       355,
+       1025
+      ],
+      "p1": [
+       715,
+       1025
+      ],
+      "with": "hop_offset"
+     },
+     "held_by": "shep"
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "callout_badge",
+     "text": "MEETEETSE, WYOMING",
+     "bbox": [
+      160,
+      110,
+      920,
+      200
+     ],
+     "t0": 23.74,
+     "word": "Wyoming",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    },
+    {
+     "type": "name_tag",
+     "text": "SHEP",
+     "bbox": [
+      450,
+      710,
+      690,
+      790
+     ],
+     "t0": 24.58,
+     "word": "Shep",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 25.42s",
+   "ground": [
+    [
+     [
+      -756,
+      792
+     ],
+     [
+      1836,
+      792
+     ],
+     [
+      1836,
+      1920
+     ],
+     [
+      -756,
+      1920
+     ]
+    ],
+    [
+     [
+      -756,
+      1200
+     ],
+     [
+      1836,
+      1200
+     ]
+    ]
+   ],
+   "perches": [
+    [
+     -180,
+     1152
+    ],
+    [
+     540,
+     1200
+    ],
+    [
+     1212,
+     1152
+    ],
+    [
+     156,
+     1488
+    ]
+   ],
+   "px_per_m_zoomed": [
+    {
+     "x": 540,
+     "y": 792,
+     "px_per_m": 156
+    },
+    {
+     "x": 540,
+     "y": 1152,
+     "px_per_m": 432
+    },
+    {
+     "x": 540,
+     "y": 1632,
+     "px_per_m": 912
+    }
+   ],
+   "ref_t": 19.0
+  },
+  {
+   "shot": 13,
+   "start": 25.42,
+   "end": 27.32,
+   "words": "Biologists found a hidden colony,",
+   "ref_mirror": "Ref Shot 17 (26.2-27.7s): Discovery reveal of hidden animals",
+   "why": "Hidden ferrets pop up around the burrow rim to reveal the Meeteetse colony.",
+   "background": {
+    "file": "layout/bg/bg_burrows.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "ferret_peeking_left.png",
+     "src": "characters/ferret_peeking_left.png",
+     "role": "hero",
+     "facing": "left",
+     "surface": "burrow lower lip (inside hole)",
+     "feet_anchor": [
+      470,
+      1055
+     ],
+     "head_top_px": [
+      257,
+      890
+     ],
+     "eye_centers_px": [
+      [
+       255,
+       906
+      ]
+     ],
+     "height_m": 0.18,
+     "body_height_px": 165,
+     "size_px": [
+      408,
+      184
+     ],
+     "bbox": [
+      203,
+      879,
+      611,
+      1063
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 25.55,
+      "duration": 0.22,
+      "overshoot": 1.15
+     },
+     "bottom_fade": 0.35
+    },
+    {
+     "cast": "ferret_peeking_right.png",
+     "src": "characters/ferret_peeking_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "burrow hole",
+     "feet_anchor": [
+      610,
+      995
+     ],
+     "head_top_px": [
+      777,
+      865
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.18,
+     "body_height_px": 130,
+     "size_px": [
+      321,
+      145
+     ],
+     "bbox": [
+      499,
+      857,
+      820,
+      1002
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 25.7,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "bottom_fade": 0.35
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "burrow ground",
+     "feet_anchor": [
+      800,
+      850
+     ],
+     "head_top_px": [
+      785,
+      685
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 165,
+     "size_px": [
+      261,
+      176
+     ],
+     "bbox": [
+      595,
+      680,
+      856,
+      856
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 25.85,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_walking_right.png",
+     "src": "characters/ferret_walking_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "burrow ground",
+     "feet_anchor": [
+      230,
+      790
+     ],
+     "head_top_px": [
+      389,
+      650
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.15,
+     "body_height_px": 140,
+     "size_px": [
+      417,
+      186
+     ],
+     "bbox": [
+      23,
+      623,
+      440,
+      809
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 26.0,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "burrow ground",
+     "feet_anchor": [
+      230,
+      1520
+     ],
+     "head_top_px": [
+      246,
+      1345
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 175,
+     "size_px": [
+      277,
+      186
+     ],
+     "bbox": [
+      170,
+      1339,
+      447,
+      1525
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 26.15,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_walking_left.png",
+     "src": "characters/ferret_walking_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "burrow ground",
+     "feet_anchor": [
+      810,
+      1550
+     ],
+     "head_top_px": [
+      645,
+      1405
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.15,
+     "body_height_px": 145,
+     "size_px": [
+      432,
+      192
+     ],
+     "bbox": [
+      593,
+      1377,
+      1025,
+      1569
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 26.3,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "callout_badge",
+     "text": "FOUND BY SHEP",
+     "bbox": [
+      310,
+      120,
+      770,
+      230
+     ],
+     "t0": 25.42,
+     "word": "Biologists",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 27.32s",
+   "perches": [
+    [
+     470,
+     1055
+    ],
+    [
+     610,
+     995
+    ],
+    [
+     800,
+     850
+    ],
+    [
+     230,
+     790
+    ],
+    [
+     230,
+     1520
+    ],
+    [
+     810,
+     1550
+    ]
+   ],
+   "ref_t": 27.5
+  },
+  {
+   "shot": 14,
+   "start": 27.32,
+   "end": 29.32,
+   "words": "before plague and distemper nearly wiped it out.",
+   "ref_mirror": "Ref Shot 13 (19.2-21.2s): Rapid die-off with Red X markers",
+   "why": "Darkened prairie + rapid Red X stamps clearly communicate the disease outbreak.",
+   "background": {
+    "file": "layout/bg/bg_prairie.jpg",
+    "treatment": "darkened_45",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened prairie ground",
+     "feet_anchor": [
+      240,
+      1240
+     ],
+     "head_top_px": [
+      226,
+      1080
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 160,
+     "size_px": [
+      254,
+      170
+     ],
+     "bbox": [
+      42,
+      1075,
+      296,
+      1245
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 27.32,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened prairie ground",
+     "feet_anchor": [
+      540,
+      1240
+     ],
+     "head_top_px": [
+      554,
+      1080
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 160,
+     "size_px": [
+      254,
+      170
+     ],
+     "bbox": [
+      485,
+      1075,
+      739,
+      1245
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 27.38,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened prairie ground",
+     "feet_anchor": [
+      820,
+      1240
+     ],
+     "head_top_px": [
+      806,
+      1080
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 160,
+     "size_px": [
+      254,
+      170
+     ],
+     "bbox": [
+      622,
+      1075,
+      876,
+      1245
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 27.44,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened prairie ground",
+     "feet_anchor": [
+      240,
+      1520
+     ],
+     "head_top_px": [
+      256,
+      1340
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 180,
+     "size_px": [
+      285,
+      192
+     ],
+     "bbox": [
+      178,
+      1334,
+      463,
+      1526
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 27.5,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened prairie ground",
+     "feet_anchor": [
+      540,
+      1520
+     ],
+     "head_top_px": [
+      524,
+      1340
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 180,
+     "size_px": [
+      285,
+      192
+     ],
+     "bbox": [
+      317,
+      1334,
+      602,
+      1526
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 27.56,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened prairie ground",
+     "feet_anchor": [
+      810,
+      1520
+     ],
+     "head_top_px": [
+      826,
+      1340
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 180,
+     "size_px": [
+      285,
+      192
+     ],
+     "bbox": [
+      748,
+      1334,
+      1033,
+      1526
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 27.62,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "warning_badge",
+     "text": "DISEASE ALERT",
+     "bbox": [
+      290,
+      120,
+      790,
+      230
+     ],
+     "t0": 27.32,
+     "word": "plague",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    },
+    {
+     "type": "red_x",
+     "text": "X",
+     "bbox": [
+      185,
+      1090,
+      295,
+      1200
+     ],
+     "t0": 27.32,
+     "word": "plague",
+     "motion": {
+      "fn": "marker_pop"
+     }
+    },
+    {
+     "type": "red_x",
+     "text": "X",
+     "bbox": [
+      485,
+      1090,
+      595,
+      1200
+     ],
+     "t0": 27.84,
+     "word": "distemper",
+     "motion": {
+      "fn": "marker_pop"
+     }
+    },
+    {
+     "type": "red_x",
+     "text": "X",
+     "bbox": [
+      755,
+      1370,
+      865,
+      1480
+     ],
+     "t0": 28.54,
+     "word": "wiped",
+     "motion": {
+      "fn": "marker_pop"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 29.32s",
+   "ref_t": 20.8
+  },
+  {
+   "shot": 15,
+   "start": 29.32,
+   "end": 31.34,
+   "words": "By 1987, only 18 ferrets survived,",
+   "ref_mirror": "Ref Shot 4 (5.2-8.4s): Darkened BG + 18 survivors grid + year",
+   "why": "Places all 18 survivors cleanly on the blue exam table surface below the caption band.",
+   "background": {
+    "file": "layout/bg/bg_breeding_facility.jpg",
+    "treatment": "darkened_55",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      145,
+      620
+     ],
+     "head_top_px": [
+      138,
+      542
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      48,
+      539,
+      172,
+      622
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.5,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      303,
+      620
+     ],
+     "head_top_px": [
+      310,
+      542
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      276,
+      539,
+      400,
+      622
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.52,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      461,
+      620
+     ],
+     "head_top_px": [
+      454,
+      542
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      364,
+      539,
+      488,
+      622
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.54,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      619,
+      620
+     ],
+     "head_top_px": [
+      626,
+      542
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      592,
+      539,
+      716,
+      622
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.56,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      777,
+      620
+     ],
+     "head_top_px": [
+      770,
+      542
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      680,
+      539,
+      804,
+      622
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.58,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      935,
+      620
+     ],
+     "head_top_px": [
+      942,
+      542
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      908,
+      539,
+      1032,
+      622
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.6,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      145,
+      820
+     ],
+     "head_top_px": [
+      138,
+      742
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      48,
+      739,
+      172,
+      822
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.62,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      303,
+      820
+     ],
+     "head_top_px": [
+      310,
+      742
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      276,
+      739,
+      400,
+      822
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.64,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      461,
+      820
+     ],
+     "head_top_px": [
+      454,
+      742
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      364,
+      739,
+      488,
+      822
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.66,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      619,
+      820
+     ],
+     "head_top_px": [
+      626,
+      742
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      592,
+      739,
+      716,
+      822
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.68,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      777,
+      820
+     ],
+     "head_top_px": [
+      770,
+      742
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      680,
+      739,
+      804,
+      822
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.7,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      935,
+      820
+     ],
+     "head_top_px": [
+      942,
+      742
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      908,
+      739,
+      1032,
+      822
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.72,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      145,
+      1020
+     ],
+     "head_top_px": [
+      138,
+      942
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      48,
+      939,
+      172,
+      1022
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.74,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      303,
+      1020
+     ],
+     "head_top_px": [
+      310,
+      942
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      276,
+      939,
+      400,
+      1022
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.76,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      461,
+      1020
+     ],
+     "head_top_px": [
+      454,
+      942
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      364,
+      939,
+      488,
+      1022
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.78,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      619,
+      1020
+     ],
+     "head_top_px": [
+      626,
+      942
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      592,
+      939,
+      716,
+      1022
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.8,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      777,
+      1020
+     ],
+     "head_top_px": [
+      770,
+      942
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      680,
+      939,
+      804,
+      1022
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.82,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      935,
+      1020
+     ],
+     "head_top_px": [
+      942,
+      942
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      908,
+      939,
+      1032,
+      1022
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 30.84,
+      "duration": 0.15,
+      "overshoot": 1.18
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF"
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "year_label",
+     "text": "1987",
+     "bbox": [
+      390,
+      65,
+      690,
+      155
+     ],
+     "t0": 29.34,
+     "word": "1987",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    },
+    {
+     "type": "counter_badge",
+     "text": "18 SURVIVORS",
+     "bbox": [
+      310,
+      210,
+      770,
+      320
+     ],
+     "t0": 30.5,
+     "word": "18",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut/zoom at 31.34s",
+   "ref_t": 6.9
+  },
+  {
+   "shot": 16,
+   "start": 31.34,
+   "end": 32.72,
+   "words": "and just seven ever bred.",
+   "ref_mirror": "Ref Shot 4/7: Zoom-in isolating the 7 founders",
+   "why": "Dims non-breeders to 25% so the 7 founders pop immediately.",
+   "background": {
+    "file": "layout/bg/bg_breeding_facility.jpg",
+    "treatment": "darkened_55",
+    "camera": {
+     "fn": "camera_2d",
+     "t0": 31.34,
+     "duration": 0.35,
+     "zoom0": 1.0,
+     "zoom1": 1.15
+    }
+   },
+   "elements": [
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      145,
+      620
+     ],
+     "head_top_px": [
+      138,
+      542
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      48,
+      539,
+      172,
+      622
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 0.25,
+     "motion": {
+      "fn": "static"
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF",
+     "red_circle": false
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      303,
+      620
+     ],
+     "head_top_px": [
+      310,
+      542
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      276,
+      539,
+      400,
+      622
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 31.76,
+      "duration": 0.16,
+      "overshoot": 1.15
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FF8C1A",
+     "red_circle": true
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      461,
+      620
+     ],
+     "head_top_px": [
+      454,
+      542
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      364,
+      539,
+      488,
+      622
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 0.25,
+     "motion": {
+      "fn": "static"
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF",
+     "red_circle": false
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      619,
+      620
+     ],
+     "head_top_px": [
+      626,
+      542
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      592,
+      539,
+      716,
+      622
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 0.25,
+     "motion": {
+      "fn": "static"
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF",
+     "red_circle": false
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      777,
+      620
+     ],
+     "head_top_px": [
+      770,
+      542
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      680,
+      539,
+      804,
+      622
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 31.76,
+      "duration": 0.16,
+      "overshoot": 1.15
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FF8C1A",
+     "red_circle": true
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      935,
+      620
+     ],
+     "head_top_px": [
+      942,
+      542
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      908,
+      539,
+      1032,
+      622
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 0.25,
+     "motion": {
+      "fn": "static"
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF",
+     "red_circle": false
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      145,
+      820
+     ],
+     "head_top_px": [
+      138,
+      742
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      48,
+      739,
+      172,
+      822
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 31.76,
+      "duration": 0.16,
+      "overshoot": 1.15
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FF8C1A",
+     "red_circle": true
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      303,
+      820
+     ],
+     "head_top_px": [
+      310,
+      742
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      276,
+      739,
+      400,
+      822
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 0.25,
+     "motion": {
+      "fn": "static"
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF",
+     "red_circle": false
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      461,
+      820
+     ],
+     "head_top_px": [
+      454,
+      742
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      364,
+      739,
+      488,
+      822
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 0.25,
+     "motion": {
+      "fn": "static"
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF",
+     "red_circle": false
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      619,
+      820
+     ],
+     "head_top_px": [
+      626,
+      742
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      592,
+      739,
+      716,
+      822
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 31.76,
+      "duration": 0.16,
+      "overshoot": 1.15
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FF8C1A",
+     "red_circle": true
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      777,
+      820
+     ],
+     "head_top_px": [
+      770,
+      742
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      680,
+      739,
+      804,
+      822
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 0.25,
+     "motion": {
+      "fn": "static"
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF",
+     "red_circle": false
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      935,
+      820
+     ],
+     "head_top_px": [
+      942,
+      742
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      908,
+      739,
+      1032,
+      822
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 0.25,
+     "motion": {
+      "fn": "static"
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF",
+     "red_circle": false
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      145,
+      1020
+     ],
+     "head_top_px": [
+      138,
+      942
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      48,
+      939,
+      172,
+      1022
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 31.76,
+      "duration": 0.16,
+      "overshoot": 1.15
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FF8C1A",
+     "red_circle": true
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      303,
+      1020
+     ],
+     "head_top_px": [
+      310,
+      942
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      276,
+      939,
+      400,
+      1022
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 0.25,
+     "motion": {
+      "fn": "static"
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF",
+     "red_circle": false
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      461,
+      1020
+     ],
+     "head_top_px": [
+      454,
+      942
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      364,
+      939,
+      488,
+      1022
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 31.76,
+      "duration": 0.16,
+      "overshoot": 1.15
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FF8C1A",
+     "red_circle": true
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      619,
+      1020
+     ],
+     "head_top_px": [
+      626,
+      942
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      592,
+      939,
+      716,
+      1022
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 0.25,
+     "motion": {
+      "fn": "static"
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF",
+     "red_circle": false
+    },
+    {
+     "cast": "ferret_standing_left.png",
+     "src": "characters/ferret_standing_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      777,
+      1020
+     ],
+     "head_top_px": [
+      770,
+      942
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      680,
+      939,
+      804,
+      1022
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 31.76,
+      "duration": 0.16,
+      "overshoot": 1.15
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FF8C1A",
+     "red_circle": true
+    },
+    {
+     "cast": "ferret_standing_right.png",
+     "src": "characters/ferret_standing_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "darkened facility grid",
+     "feet_anchor": [
+      935,
+      1020
+     ],
+     "head_top_px": [
+      942,
+      942
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.2,
+     "body_height_px": 78,
+     "size_px": [
+      124,
+      83
+     ],
+     "bbox": [
+      908,
+      939,
+      1032,
+      1022
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 0.25,
+     "motion": {
+      "fn": "static"
+     },
+     "airborne": true,
+     "airborne_infographic": true,
+     "silhouette": "#FFFFFF",
+     "red_circle": false
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "counter_badge",
+     "text": "ONLY 7 FOUNDERS",
+     "bbox": [
+      290,
+      120,
+      790,
+      230
+     ],
+     "t0": 31.76,
+     "word": "seven",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 32.72s",
+   "ref_t": 8.1
+  },
+  {
+   "shot": 17,
+   "start": 32.72,
+   "end": 35.26,
+   "words": "From those seven founders, over 10,000 kits have been born in care,",
+   "ref_mirror": "Ref Shot 21 (34.2-36.1s): Rolling 10,000+ counter + kits",
+   "why": "Blurred clinic isolates gloved vet hands holding a ferret while kits pop across the table.",
+   "background": {
+    "file": "layout/bg/bg_breeding_facility.jpg",
+    "treatment": "blurred_6px",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "vet_holding_ferret.png",
+     "src": "characters/vet_holding_ferret.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "vet hands from bottom-right edge",
+     "feet_anchor": [
+      707,
+      1890
+     ],
+     "head_top_px": [
+      717,
+      951
+     ],
+     "eye_centers_px": [
+      [
+       824,
+       1169
+      ]
+     ],
+     "height_m": 0.25,
+     "body_height_px": 939,
+     "size_px": [
+      1340,
+      997
+     ],
+     "bbox": [
+      -1,
+      920,
+      1339,
+      1917
+     ],
+     "eyes": true,
+     "layer": 3,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "slide_in",
+      "t0": 32.72,
+      "duration": 0.44,
+      "word": "From",
+      "p0": [
+       707,
+       2400
+      ],
+      "p1": [
+       707,
+       1890
+      ]
+     },
+     "edge_cut": true
+    },
+    {
+     "cast": "ferret_kits_left.png",
+     "src": "characters/ferret_kits_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "gloved hand / exam table",
+     "feet_anchor": [
+      200,
+      1790
+     ],
+     "head_top_px": [
+      243,
+      1595
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.12,
+     "body_height_px": 195,
+     "size_px": [
+      310,
+      229
+     ],
+     "bbox": [
+      103,
+      1570,
+      413,
+      1799
+     ],
+     "eyes": false,
+     "layer": 4,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 33.4,
+      "duration": 0.2,
+      "overshoot": 1.18
+     }
+    },
+    {
+     "cast": "ferret_kits_right.png",
+     "src": "characters/ferret_kits_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "gloved hand / exam table",
+     "feet_anchor": [
+      540,
+      1690
+     ],
+     "head_top_px": [
+      499,
+      1505
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.12,
+     "body_height_px": 185,
+     "size_px": [
+      294,
+      217
+     ],
+     "bbox": [
+      338,
+      1481,
+      632,
+      1698
+     ],
+     "eyes": false,
+     "layer": 4,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 33.6,
+      "duration": 0.2,
+      "overshoot": 1.18
+     }
+    },
+    {
+     "cast": "ferret_kits_left.png",
+     "src": "characters/ferret_kits_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "gloved hand / exam table",
+     "feet_anchor": [
+      810,
+      1750
+     ],
+     "head_top_px": [
+      853,
+      1560
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.12,
+     "body_height_px": 190,
+     "size_px": [
+      302,
+      223
+     ],
+     "bbox": [
+      716,
+      1536,
+      1018,
+      1759
+     ],
+     "eyes": false,
+     "layer": 4,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 33.8,
+      "duration": 0.2,
+      "overshoot": 1.18
+     }
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "counter_badge",
+     "text": "10,000+ BORN",
+     "bbox": [
+      300,
+      120,
+      780,
+      230
+     ],
+     "t0": 33.76,
+     "word": "10,000",
+     "motion": {
+      "fn": "counter_value",
+      "start_val": 0,
+      "end_val": 10000,
+      "t1": 35.08
+     }
+    }
+   ],
+   "transition_out": "hard cut at 35.26s",
+   "perches": [
+    [
+     540,
+     1680
+    ],
+    [
+     340,
+     1730
+    ],
+    [
+     760,
+     1610
+    ],
+    [
+     680,
+     1315
+    ],
+    [
+     200,
+     1790
+    ],
+    [
+     540,
+     1690
+    ],
+    [
+     810,
+     1750
+    ]
+   ],
+   "ref_t": 16.8
+  },
+  {
+   "shot": 18,
+   "start": 35.26,
+   "end": 36.58,
+   "words": "with hundreds back in the wild.",
+   "ref_mirror": "Ref Shot 31 (54.8-57.4s): Return to wild + crowd cascade",
+   "why": "Ferrets scurry across the open prairie, paying off Story #2.",
+   "background": {
+    "file": "layout/bg/bg_prairie.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    },
+    "bg_zoom": {
+     "scale": 1.65,
+     "anchor": "bottom"
+    }
+   },
+   "elements": [
+    {
+     "cast": "ferret_walking_right.png",
+     "src": "characters/ferret_walking_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "zoomed prairie foreground (y=1260)",
+     "feet_anchor": [
+      540,
+      1260
+     ],
+     "head_top_px": [
+      813,
+      1020
+     ],
+     "eye_centers_px": [
+      [
+       818,
+       1056
+      ]
+     ],
+     "height_m": 0.15,
+     "body_height_px": 240,
+     "size_px": [
+      715,
+      318
+     ],
+     "bbox": [
+      186,
+      974,
+      901,
+      1292
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "hop_offset",
+      "t0": 35.26
+     }
+    },
+    {
+     "cast": "ferret_walking_left.png",
+     "src": "characters/ferret_walking_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "zoomed prairie ground",
+     "feet_anchor": [
+      180,
+      831
+     ],
+     "head_top_px": [
+      72,
+      736
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.15,
+     "body_height_px": 95,
+     "size_px": [
+      283,
+      126
+     ],
+     "bbox": [
+      38,
+      718,
+      321,
+      844
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 35.56,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_walking_right.png",
+     "src": "characters/ferret_walking_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "zoomed prairie ground",
+     "feet_anchor": [
+      380,
+      831
+     ],
+     "head_top_px": [
+      493,
+      731
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.15,
+     "body_height_px": 100,
+     "size_px": [
+      298,
+      133
+     ],
+     "bbox": [
+      232,
+      712,
+      530,
+      845
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 35.61,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_walking_left.png",
+     "src": "characters/ferret_walking_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "zoomed prairie ground",
+     "feet_anchor": [
+      700,
+      831
+     ],
+     "head_top_px": [
+      588,
+      733
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.15,
+     "body_height_px": 98,
+     "size_px": [
+      292,
+      130
+     ],
+     "bbox": [
+      553,
+      714,
+      845,
+      844
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 35.660000000000004,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_walking_right.png",
+     "src": "characters/ferret_walking_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "zoomed prairie ground",
+     "feet_anchor": [
+      890,
+      831
+     ],
+     "head_top_px": [
+      1005,
+      729
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.15,
+     "body_height_px": 102,
+     "size_px": [
+      304,
+      135
+     ],
+     "bbox": [
+      739,
+      709,
+      1043,
+      844
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 35.71,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_walking_left.png",
+     "src": "characters/ferret_walking_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "zoomed prairie ground",
+     "feet_anchor": [
+      177,
+      897
+     ],
+     "head_top_px": [
+      51,
+      787
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.15,
+     "body_height_px": 110,
+     "size_px": [
+      328,
+      146
+     ],
+     "bbox": [
+      12,
+      766,
+      340,
+      912
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 35.760000000000005,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_walking_right.png",
+     "src": "characters/ferret_walking_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "zoomed prairie ground",
+     "feet_anchor": [
+      300,
+      831
+     ],
+     "head_top_px": [
+      413,
+      731
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.15,
+     "body_height_px": 100,
+     "size_px": [
+      298,
+      133
+     ],
+     "bbox": [
+      152,
+      712,
+      450,
+      845
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 35.81,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_walking_left.png",
+     "src": "characters/ferret_walking_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "zoomed prairie ground",
+     "feet_anchor": [
+      780,
+      831
+     ],
+     "head_top_px": [
+      666,
+      731
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.15,
+     "body_height_px": 100,
+     "size_px": [
+      298,
+      133
+     ],
+     "bbox": [
+      630,
+      712,
+      928,
+      845
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 35.86,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "ferret_walking_right.png",
+     "src": "characters/ferret_walking_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "zoomed prairie ground",
+     "feet_anchor": [
+      903,
+      930
+     ],
+     "head_top_px": [
+      1030,
+      818
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.15,
+     "body_height_px": 112,
+     "size_px": [
+      334,
+      149
+     ],
+     "bbox": [
+      738,
+      797,
+      1072,
+      946
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 35.910000000000004,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "callout_badge",
+     "text": "300-400 IN THE WILD",
+     "bbox": [
+      160,
+      120,
+      920,
+      230
+     ],
+     "t0": 35.56,
+     "word": "hundreds",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 36.58s",
+   "ground": [
+    [
+     [
+      -351,
+      616
+     ],
+     [
+      1431,
+      616
+     ],
+     [
+      1431,
+      1920
+     ],
+     [
+      -351,
+      1920
+     ]
+    ],
+    [
+     [
+      -351,
+      831
+     ],
+     [
+      1431,
+      831
+     ]
+    ],
+    [
+     [
+      -351,
+      1260
+     ],
+     [
+      1431,
+      1260
+     ]
+    ]
+   ],
+   "perches": [
+    [
+     540,
+     963
+    ],
+    [
+     177,
+     897
+    ],
+    [
+     903,
+     930
+    ],
+    [
+     540,
+     1260
+    ],
+    [
+     45,
+     1194
+    ],
+    [
+     1035,
+     1194
+    ]
+   ],
+   "px_per_m_zoomed": [
+    {
+     "x": 540,
+     "y": 666,
+     "px_per_m": 99
+    },
+    {
+     "x": 540,
+     "y": 963,
+     "px_per_m": 429
+    },
+    {
+     "x": 540,
+     "y": 1392,
+     "px_per_m": 1072
+    }
+   ],
+   "ref_t": 57.1
+  },
+  {
+   "shot": 19,
+   "start": 36.58,
+   "end": 38.24,
+   "words": "But the closest call belongs to the Mauritius kestrel,",
+   "ref_mirror": "Ref Shot 22 (36.1-37.6s): #3 badge + bird on mossy branch + name tag",
+   "why": "Exact mirror of Old Blue's intro: kestrel perched on the mossy branch peak, clear of tag and captions.",
+   "background": {
+    "file": "layout/bg/bg_tropical_branch.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "kestrel_perched_left.png",
+     "src": "characters/kestrel_perched_left.png",
+     "role": "hero",
+     "facing": "left",
+     "surface": "mossy branch peak (y=800)",
+     "feet_anchor": [
+      690,
+      810
+     ],
+     "head_top_px": [
+      710,
+      396
+     ],
+     "eye_centers_px": [
+      [
+       717,
+       421
+      ]
+     ],
+     "height_m": 0.25,
+     "layout_px_per_m": 2300,
+     "hero_boost": 0.72,
+     "body_height_px": 414,
+     "size_px": [
+      458,
+      792
+     ],
+     "bbox": [
+      502,
+      379,
+      960,
+      1171
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "idle_bob",
+      "t0": 36.58,
+      "eyes_pop_t0": 37.58,
+      "eyes_word": "Mauritius"
+     },
+     "note": "0.72x so head clears name tag and tail clears captions"
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "story_badge",
+     "text": "#3",
+     "bbox": [
+      60,
+      70,
+      200,
+      210
+     ],
+     "t0": 36.58,
+     "word": "But",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    },
+    {
+     "type": "name_tag",
+     "text": "MAURITIUS KESTREL",
+     "bbox": [
+      170,
+      150,
+      910,
+      235
+     ],
+     "t0": 37.94,
+     "word": "kestrel",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 38.24s",
+   "ref_t": 37.4
+  },
+  {
+   "shot": 20,
+   "start": 38.24,
+   "end": 39.46,
+   "words": "an Indian Ocean falcon.",
+   "ref_mirror": "Ref Shot 23 (37.6-39.0s): Globe zoom + Red X + flag pin",
+   "why": "Corrects Mauritius landmark to (1172, 1175) east of Madagascar on earth_indian_ocean.png.",
+   "background": {
+    "file": "layout/bg/space_9x16.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "camera_2d",
+     "t0": 38.56,
+     "duration": 0.62,
+     "zoom0": 1.0,
+     "zoom1": 1.28
+    },
+    "overlays": [
+     {
+      "file": "layout/bg/earth_indian_ocean.png",
+      "size": [
+       1248,
+       1248
+      ],
+      "center": [
+       540,
+       1060
+      ]
+     }
+    ]
+   },
+   "elements": [],
+   "props": [],
+   "graphics": [
+    {
+     "type": "red_x",
+     "text": "X",
+     "bbox": [
+      635,
+      1055,
+      745,
+      1165
+     ],
+     "t0": 38.56,
+     "word": "Indian",
+     "motion": {
+      "fn": "marker_pop"
+     },
+     "note": "Positioned at corrected Mauritius (1172,1175) mapped to 1080x1920"
+    },
+    {
+     "type": "flag_pin",
+     "text": "MAURITIUS",
+     "bbox": [
+      610,
+      950,
+      770,
+      1045
+     ],
+     "t0": 38.76,
+     "word": "Ocean",
+     "motion": {
+      "fn": "pop_scale"
+     },
+     "bands": [
+      [
+       235,
+       40,
+       54
+      ],
+      [
+       26,
+       32,
+       109
+      ],
+      [
+       255,
+       213,
+       0
+      ],
+      [
+       0,
+       165,
+       81
+      ]
+     ]
+    }
+   ],
+   "transition_out": "smooth zoom-out/cut at 39.46s",
+   "ref_t": 38.85
+  },
+  {
+   "shot": 21,
+   "start": 39.46,
+   "end": 41.92,
+   "words": "In 1974, DDT pesticides and invasive predators",
+   "ref_mirror": "Ref Shot 25/14: Darkened BG + year + warning icons",
+   "why": "Darkened gorge isolates the hero kestrel between DDT and PREDATORS warning badges.",
+   "background": {
+    "file": "layout/bg/bg_tropical_branch.jpg",
+    "treatment": "darkened_40",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "kestrel_perched_closeup_right.png",
+     "src": "characters/kestrel_perched_closeup_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "mossy branch perch (y=972)",
+     "feet_anchor": [
+      450,
+      972
+     ],
+     "head_top_px": [
+      443,
+      502
+     ],
+     "eye_centers_px": [
+      [
+       474,
+       565
+      ]
+     ],
+     "height_m": 0.25,
+     "body_height_px": 470,
+     "size_px": [
+      328,
+      501
+     ],
+     "bbox": [
+      337,
+      488,
+      665,
+      989
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "idle_bob",
+      "t0": 39.46
+     }
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "year_label",
+     "text": "1974",
+     "bbox": [
+      390,
+      100,
+      690,
+      190
+     ],
+     "t0": 39.56,
+     "word": "1974",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    },
+    {
+     "type": "warning_badge",
+     "text": "DDT",
+     "bbox": [
+      50,
+      420,
+      340,
+      540
+     ],
+     "t0": 40.46,
+     "word": "DDT",
+     "motion": {
+      "fn": "marker_pop"
+     }
+    },
+    {
+     "type": "warning_badge",
+     "text": "PREDATORS",
+     "bbox": [
+      700,
+      420,
+      1020,
+      540
+     ],
+     "t0": 41.38,
+     "word": "invasive",
+     "motion": {
+      "fn": "marker_pop"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 41.92s",
+   "ref_t": 42.5
+  },
+  {
+   "shot": 22,
+   "start": 41.92,
+   "end": 43.26,
+   "words": "left four wild birds on Earth,",
+   "ref_mirror": "Ref Shot 24 (39.0-41.0s): Branch atop Earth globe + 4 birds + counter",
+   "why": "Visualizes 'only 4 left on Earth' by perching all 4 kestrels on a branch atop the globe.",
+   "background": {
+    "file": "layout/bg/space_9x16.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    },
+    "overlays": [
+     {
+      "file": "layout/bg/earth_indian_ocean.png",
+      "size": [
+       1248,
+       1248
+      ],
+      "center": [
+       540,
+       1380
+      ]
+     }
+    ]
+   },
+   "elements": [
+    {
+     "cast": "kestrel_perched_left.png",
+     "src": "characters/kestrel_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "branch resting on globe",
+     "feet_anchor": [
+      250,
+      855
+     ],
+     "head_top_px": [
+      259,
+      670
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 185,
+     "size_px": [
+      205,
+      354
+     ],
+     "bbox": [
+      166,
+      662,
+      371,
+      1016
+     ],
+     "eyes": false,
+     "layer": 3,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 42.18,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_perched_right.png",
+     "src": "characters/kestrel_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "branch resting on globe",
+     "feet_anchor": [
+      440,
+      855
+     ],
+     "head_top_px": [
+      431,
+      670
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 185,
+     "size_px": [
+      205,
+      354
+     ],
+     "bbox": [
+      320,
+      662,
+      525,
+      1016
+     ],
+     "eyes": false,
+     "layer": 3,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 42.26,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_perched_left.png",
+     "src": "characters/kestrel_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "branch resting on globe",
+     "feet_anchor": [
+      640,
+      855
+     ],
+     "head_top_px": [
+      649,
+      670
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 185,
+     "size_px": [
+      205,
+      354
+     ],
+     "bbox": [
+      556,
+      662,
+      761,
+      1016
+     ],
+     "eyes": false,
+     "layer": 3,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 42.339999999999996,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_perched_right.png",
+     "src": "characters/kestrel_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "branch resting on globe",
+     "feet_anchor": [
+      830,
+      855
+     ],
+     "head_top_px": [
+      821,
+      670
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 185,
+     "size_px": [
+      205,
+      354
+     ],
+     "bbox": [
+      710,
+      662,
+      915,
+      1016
+     ],
+     "eyes": false,
+     "layer": 3,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 42.42,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    }
+   ],
+   "props": [
+    {
+     "name": "globe_branch.png",
+     "src": "build/props/globe_branch.png",
+     "bbox": [
+      120,
+      825,
+      960,
+      930
+     ],
+     "layer": 2,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 41.92
+     }
+    }
+   ],
+   "graphics": [
+    {
+     "type": "counter_badge",
+     "text": "4 LEFT ON EARTH",
+     "bbox": [
+      290,
+      120,
+      790,
+      230
+     ],
+     "t0": 42.18,
+     "word": "four",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 43.26s",
+   "ground": [
+    [
+     [
+      140,
+      855
+     ],
+     [
+      940,
+      855
+     ]
+    ]
+   ],
+   "ref_t": 40.8
+  },
+  {
+   "shot": 23,
+   "start": 43.26,
+   "end": 44.2,
+   "words": "with one breeding pair.",
+   "ref_mirror": "Ref Shot 25 (41.0-42.8s): Blurred BG + facing pair + hearts",
+   "why": "Two closeup kestrels face each other on the blurred branch with floating hearts between them.",
+   "background": {
+    "file": "layout/bg/bg_tropical_branch.jpg",
+    "treatment": "blurred_6px",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "kestrel_perched_closeup_right.png",
+     "src": "characters/kestrel_perched_closeup_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "mossy branch (y=985)",
+     "feet_anchor": [
+      330,
+      985
+     ],
+     "head_top_px": [
+      323,
+      535
+     ],
+     "eye_centers_px": [
+      [
+       353,
+       595
+      ]
+     ],
+     "height_m": 0.25,
+     "body_height_px": 450,
+     "size_px": [
+      314,
+      480
+     ],
+     "bbox": [
+      222,
+      521,
+      536,
+      1001
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 43.26,
+      "word": "with"
+     }
+    },
+    {
+     "cast": "kestrel_perched_closeup_left.png",
+     "src": "characters/kestrel_perched_closeup_left.png",
+     "role": "hero",
+     "facing": "left",
+     "surface": "mossy branch (y=855)",
+     "feet_anchor": [
+      750,
+      855
+     ],
+     "head_top_px": [
+      757,
+      405
+     ],
+     "eye_centers_px": [
+      [
+       728,
+       465
+      ]
+     ],
+     "height_m": 0.25,
+     "body_height_px": 450,
+     "size_px": [
+      314,
+      480
+     ],
+     "bbox": [
+      545,
+      391,
+      859,
+      871
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 43.26,
+      "word": "with"
+     }
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "callout_badge",
+     "text": "1 BREEDING PAIR",
+     "bbox": [
+      290,
+      120,
+      790,
+      230
+     ],
+     "t0": 43.38,
+     "word": "one",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    },
+    {
+     "type": "floating_hearts",
+     "text": "♥",
+     "bbox": [
+      470,
+      580,
+      610,
+      760
+     ],
+     "t0": 43.38,
+     "word": "one",
+     "motion": {
+      "fn": "floating_heart"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 44.20s",
+   "ref_t": 42.5
+  },
+  {
+   "shot": 24,
+   "start": 44.2,
+   "end": 45.66,
+   "words": "Experts declared the species doomed.",
+   "ref_mirror": "Ref Shot 1/19: Drooping eye + wooden stamp slam DOOMED",
+   "why": "Kestrel's eye droops right before the wooden stamp slams DOOMED across the frame.",
+   "background": {
+    "file": "layout/bg/bg_tropical_branch.jpg",
+    "treatment": "darkened_45",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "kestrel_perched_left.png",
+     "src": "characters/kestrel_perched_left.png",
+     "role": "hero",
+     "facing": "left",
+     "surface": "mossy branch (y=985)",
+     "feet_anchor": [
+      360,
+      985
+     ],
+     "head_top_px": [
+      373,
+      710
+     ],
+     "eye_centers_px": [
+      [
+       381,
+       727
+      ]
+     ],
+     "height_m": 0.25,
+     "body_height_px": 275,
+     "size_px": [
+      304,
+      526
+     ],
+     "bbox": [
+      235,
+      698,
+      539,
+      1224
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "eye_state",
+      "t0": 44.82,
+      "word": "species",
+      "droop": 0.65
+     }
+    }
+   ],
+   "props": [
+    {
+     "name": "wooden_rubber_stamp",
+     "bbox": [
+      280,
+      120,
+      800,
+      460
+     ],
+     "layer": 4,
+     "motion": {
+      "fn": "stamp_slam",
+      "t0": 45.02,
+      "word": "doomed"
+     },
+     "src": "build/props/wooden_rubber_stamp.png"
+    }
+   ],
+   "graphics": [
+    {
+     "type": "ink_stamp",
+     "text": "DOOMED",
+     "bbox": [
+      180,
+      300,
+      900,
+      520
+     ],
+     "tilt_deg": -5,
+     "t0": 45.27,
+     "word": "doomed"
+    }
+   ],
+   "transition_out": "hard cut at 45.66s",
+   "ref_t": 2.55,
+   "still_t": 45.55
+  },
+  {
+   "shot": 25,
+   "start": 45.66,
+   "end": 47.8,
+   "words": "Instead, biologist Carl Jones pulled eggs from nests,",
+   "ref_mirror": "Ref Shot 27 (45.1-47.8s): Gloved hand pulling egg from branch",
+   "why": "Gloved hand reaches down to pull the speckled egg while the kestrel watches on the left.",
+   "background": {
+    "file": "layout/bg/bg_tropical_branch.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "kestrel_perched_left.png",
+     "src": "characters/kestrel_perched_left.png",
+     "role": "hero",
+     "facing": "left",
+     "surface": "mossy branch left (y=980)",
+     "feet_anchor": [
+      290,
+      980
+     ],
+     "head_top_px": [
+      309,
+      590
+     ],
+     "eye_centers_px": [
+      [
+       315,
+       613
+      ]
+     ],
+     "height_m": 0.25,
+     "layout_px_per_m": 1950,
+     "hero_boost": 0.8,
+     "body_height_px": 390,
+     "size_px": [
+      432,
+      746
+     ],
+     "bbox": [
+      113,
+      574,
+      545,
+      1320
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "idle_bob",
+      "t0": 45.66
+     },
+     "note": "Kestrel watching from left (0.8x to clear captions)"
+    },
+    {
+     "cast": "kestrel_egg_1.png",
+     "src": "characters/kestrel_egg_1.png",
+     "role": "prop",
+     "facing": "left",
+     "surface": "mossy branch peak (y=820)",
+     "feet_anchor": [
+      680,
+      880
+     ],
+     "head_top_px": [
+      679,
+      751
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.04,
+     "layout_px_per_m": 2300,
+     "hero_boost": 1.4,
+     "body_height_px": 129,
+     "size_px": [
+      169,
+      137
+     ],
+     "bbox": [
+      605,
+      760,
+      765,
+      890
+     ],
+     "eyes": false,
+     "layer": 3,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "static",
+      "t0": 45.66,
+      "vanish_t0": 47.15
+     },
+     "note": "Egg on branch; vanishes when hand grabs it at 47.15s"
+    },
+    {
+     "cast": "gloved_hand_egg.png",
+     "src": "build/props/gloved_hand_egg_speckled.png",
+     "role": "prop",
+     "facing": "left",
+     "surface": "reaching from top",
+     "feet_anchor": [
+      680,
+      860
+     ],
+     "head_top_px": [
+      722,
+      536
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.18,
+     "layout_px_per_m": 1800,
+     "hero_boost": 1.0,
+     "body_height_px": 324,
+     "size_px": [
+      474,
+      350
+     ],
+     "bbox": [
+      575,
+      535,
+      1115,
+      955
+     ],
+     "eyes": false,
+     "layer": 4,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "slide_in",
+      "t0": 46.9,
+      "duration": 0.25,
+      "word": "pulled",
+      "p0": [
+       575,
+       -450
+      ],
+      "p1": [
+       575,
+       535
+      ],
+      "retract_t0": 47.3,
+      "retract_duration": 0.4
+     },
+     "note": "Gloved hand reaches & retracts",
+     "edge_cut": true
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "callout_badge",
+     "text": "DOUBLE CLUTCHING",
+     "bbox": [
+      280,
+      120,
+      800,
+      230
+     ],
+     "t0": 46.9,
+     "word": "pulled",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 47.80s",
+   "ref_t": 46.8
+  },
+  {
+   "shot": 26,
+   "start": 47.8,
+   "end": 49.96,
+   "words": "hand-raised chicks, and built predator-proof boxes.",
+   "ref_mirror": "Ref Shot 27/28: Blurred BG + chick + nest box",
+   "why": "Pairs the hand-raised chick on the left with the predator-proof nest box on the right.",
+   "background": {
+    "file": "layout/bg/bg_tropical_branch.jpg",
+    "treatment": "blurred_8px",
+    "camera": {
+     "fn": "none"
+    },
+    "bg_zoom": {
+     "scale": 1.25,
+     "anchor": "top"
+    }
+   },
+   "elements": [
+    {
+     "cast": "kestrel_chick_right.png",
+     "src": "characters/kestrel_chick_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "zoomed mossy branch (y=1215)",
+     "feet_anchor": [
+      300,
+      1215
+     ],
+     "head_top_px": [
+      288,
+      885
+     ],
+     "eye_centers_px": [
+      [
+       333,
+       923
+      ],
+      [
+       278,
+       944
+      ]
+     ],
+     "height_m": 0.14,
+     "body_height_px": 330,
+     "size_px": [
+      328,
+      361
+     ],
+     "bbox": [
+      73,
+      874,
+      401,
+      1235
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 48.08,
+      "word": "hand-raised"
+     }
+    },
+    {
+     "cast": "nest_box.png",
+     "src": "characters/nest_box.png",
+     "role": "prop",
+     "facing": "left",
+     "surface": "zoomed mossy branch (y=1175)",
+     "feet_anchor": [
+      750,
+      1175
+     ],
+     "head_top_px": [
+      807,
+      705
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.45,
+     "body_height_px": 470,
+     "size_px": [
+      442,
+      488
+     ],
+     "bbox": [
+      563,
+      696,
+      1005,
+      1184
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 49.0,
+      "word": "predator-proof"
+     },
+     "shadow": true
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "callout_badge",
+     "text": "NEST BOX",
+     "bbox": [
+      610,
+      510,
+      950,
+      610
+     ],
+     "t0": 49.34,
+     "word": "boxes",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "hard cut at 49.96s",
+   "ground": [
+    [
+     [
+      120,
+      1215
+     ],
+     [
+      500,
+      1215
+     ],
+     [
+      750,
+      1175
+     ],
+     [
+      960,
+      1175
+     ]
+    ]
+   ],
+   "perches": [
+    [
+     300,
+     1215
+    ],
+    [
+     750,
+     1175
+    ]
+   ],
+   "px_per_m_zoomed": [
+    {
+     "x": 440,
+     "y": 1212,
+     "px_per_m": 2875
+    },
+    {
+     "x": 740,
+     "y": 1000,
+     "px_per_m": 2875
+    }
+   ],
+   "ref_t": 48.9
+  },
+  {
+   "shot": 27,
+   "start": 49.96,
+   "end": 51.8,
+   "words": "Pulling eggs tricked females into laying more.",
+   "ref_mirror": "Ref Shot 28/29 (47.8-51.4s): Red ? + eggs + chalkboard tally marks",
+   "why": "Kestrel reacts with Red ? as extra eggs pop onto the branch and tally marks draw on the chalkboard.",
+   "background": {
+    "file": "layout/bg/bg_tropical_branch.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "kestrel_perched_closeup_right.png",
+     "src": "characters/kestrel_perched_closeup_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "mossy branch left (y=988)",
+     "feet_anchor": [
+      290,
+      988
+     ],
+     "head_top_px": [
+      283,
+      548
+     ],
+     "eye_centers_px": [
+      [
+       312,
+       607
+      ]
+     ],
+     "height_m": 0.25,
+     "body_height_px": 440,
+     "size_px": [
+      307,
+      469
+     ],
+     "bbox": [
+      184,
+      535,
+      491,
+      1004
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "idle_bob",
+      "t0": 49.96
+     }
+    },
+    {
+     "cast": "kestrel_egg_1.png",
+     "src": "characters/kestrel_egg_1.png",
+     "role": "prop",
+     "facing": "left",
+     "surface": "mossy branch peak (y=800)",
+     "feet_anchor": [
+      630,
+      910
+     ],
+     "head_top_px": [
+      659,
+      711
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.04,
+     "layout_px_per_m": 2300,
+     "hero_boost": 1.4,
+     "body_height_px": 129,
+     "size_px": [
+      169,
+      137
+     ],
+     "bbox": [
+      560,
+      795,
+      700,
+      910
+     ],
+     "eyes": false,
+     "layer": 3,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 50.18,
+      "word": "eggs"
+     },
+     "note": "Egg 1 on branch"
+    },
+    {
+     "cast": "kestrel_egg_2.png",
+     "src": "characters/kestrel_egg_2.png",
+     "role": "prop",
+     "facing": "left",
+     "surface": "mossy branch right (y=920)",
+     "feet_anchor": [
+      805,
+      900
+     ],
+     "head_top_px": [
+      839,
+      791
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.04,
+     "layout_px_per_m": 2300,
+     "hero_boost": 1.4,
+     "body_height_px": 129,
+     "size_px": [
+      166,
+      138
+     ],
+     "bbox": [
+      735,
+      785,
+      875,
+      900
+     ],
+     "eyes": false,
+     "layer": 3,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 51.36,
+      "word": "more"
+     },
+     "note": "Egg 2 on branch"
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "question_mark",
+     "text": "?",
+     "bbox": [
+      240,
+      420,
+      340,
+      520
+     ],
+     "t0": 50.36,
+     "word": "tricked",
+     "motion": {
+      "fn": "marker_pop"
+     }
+    },
+    {
+     "type": "chalkboard",
+     "text": "EXTRA EGGS",
+     "bbox": [
+      520,
+      180,
+      1000,
+      500
+     ],
+     "t0": 49.96,
+     "word": "Pulling",
+     "motion": {
+      "fn": "line_reveal",
+      "tally_t0": 51.2
+     }
+    }
+   ],
+   "transition_out": "hard cut at 51.80s",
+   "ref_t": 51.1
+  },
+  {
+   "shot": 28,
+   "start": 51.8,
+   "end": 54.7,
+   "words": "In one decade, he reared and released over 300 captive-bred birds.",
+   "ref_mirror": "Ref Shot 30/31: Release flock + rolling 300+ counter",
+   "why": "Flock of captive-bred kestrels fills the Mauritius gorge sky as the counter rolls to 300.",
+   "background": {
+    "file": "layout/bg/bg_mauritius_gorge.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "kestrel_flight_right.png",
+     "src": "characters/kestrel_flight_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "soaring over gorge",
+     "feet_anchor": [
+      520,
+      940
+     ],
+     "head_top_px": [
+      384,
+      590
+     ],
+     "eye_centers_px": [
+      [
+       368,
+       606
+      ],
+      [
+       407,
+       606
+      ]
+     ],
+     "height_m": 0.25,
+     "layout_px_per_m": 1400,
+     "hero_boost": 1.0,
+     "body_height_px": 350,
+     "size_px": [
+      511,
+      385
+     ],
+     "bbox": [
+      51,
+      574,
+      562,
+      959
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "idle_bob",
+      "t0": 51.8
+     },
+     "note": "Hero flying kestrel",
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_left.png",
+     "src": "characters/kestrel_flight_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "gorge sky",
+     "feet_anchor": [
+      130,
+      360
+     ],
+     "head_top_px": [
+      175,
+      245
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 115,
+     "size_px": [
+      168,
+      126
+     ],
+     "bbox": [
+      117,
+      240,
+      285,
+      366
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 52.9,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_right.png",
+     "src": "characters/kestrel_flight_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "gorge sky",
+     "feet_anchor": [
+      360,
+      340
+     ],
+     "head_top_px": [
+      317,
+      230
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 110,
+     "size_px": [
+      161,
+      121
+     ],
+     "bbox": [
+      212,
+      225,
+      373,
+      346
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 52.94,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_left.png",
+     "src": "characters/kestrel_flight_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "gorge sky",
+     "feet_anchor": [
+      640,
+      350
+     ],
+     "head_top_px": [
+      685,
+      235
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 115,
+     "size_px": [
+      168,
+      126
+     ],
+     "bbox": [
+      627,
+      230,
+      795,
+      356
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 52.98,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_right.png",
+     "src": "characters/kestrel_flight_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "gorge sky",
+     "feet_anchor": [
+      890,
+      380
+     ],
+     "head_top_px": [
+      845,
+      265
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 115,
+     "size_px": [
+      168,
+      126
+     ],
+     "bbox": [
+      736,
+      260,
+      904,
+      386
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 53.019999999999996,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_left.png",
+     "src": "characters/kestrel_flight_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "gorge sky",
+     "feet_anchor": [
+      820,
+      560
+     ],
+     "head_top_px": [
+      868,
+      435
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 125,
+     "size_px": [
+      183,
+      137
+     ],
+     "bbox": [
+      805,
+      429,
+      988,
+      566
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 53.059999999999995,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_right.png",
+     "src": "characters/kestrel_flight_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "gorge sky",
+     "feet_anchor": [
+      940,
+      680
+     ],
+     "head_top_px": [
+      891,
+      555
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 125,
+     "size_px": [
+      183,
+      137
+     ],
+     "bbox": [
+      772,
+      549,
+      955,
+      686
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 53.1,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_left.png",
+     "src": "characters/kestrel_flight_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "gorge sky",
+     "feet_anchor": [
+      120,
+      1020
+     ],
+     "head_top_px": [
+      168,
+      895
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 125,
+     "size_px": [
+      183,
+      137
+     ],
+     "bbox": [
+      105,
+      889,
+      288,
+      1026
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 53.14,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_right.png",
+     "src": "characters/kestrel_flight_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "gorge sky",
+     "feet_anchor": [
+      320,
+      1060
+     ],
+     "head_top_px": [
+      270,
+      930
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 130,
+     "size_px": [
+      190,
+      143
+     ],
+     "bbox": [
+      146,
+      924,
+      336,
+      1067
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 53.18,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_left.png",
+     "src": "characters/kestrel_flight_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "gorge sky",
+     "feet_anchor": [
+      580,
+      1040
+     ],
+     "head_top_px": [
+      628,
+      915
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 125,
+     "size_px": [
+      183,
+      137
+     ],
+     "bbox": [
+      565,
+      909,
+      748,
+      1046
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 53.22,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_right.png",
+     "src": "characters/kestrel_flight_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "gorge sky",
+     "feet_anchor": [
+      820,
+      980
+     ],
+     "head_top_px": [
+      771,
+      855
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 125,
+     "size_px": [
+      183,
+      137
+     ],
+     "bbox": [
+      652,
+      849,
+      835,
+      986
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 53.26,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_left.png",
+     "src": "characters/kestrel_flight_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "gorge sky",
+     "feet_anchor": [
+      700,
+      780
+     ],
+     "head_top_px": [
+      747,
+      660
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 120,
+     "size_px": [
+      175,
+      132
+     ],
+     "bbox": [
+      686,
+      654,
+      861,
+      786
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 53.3,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_right.png",
+     "src": "characters/kestrel_flight_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "gorge sky",
+     "feet_anchor": [
+      930,
+      880
+     ],
+     "head_top_px": [
+      883,
+      760
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 120,
+     "size_px": [
+      175,
+      132
+     ],
+     "bbox": [
+      769,
+      754,
+      944,
+      886
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 53.339999999999996,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "counter_badge",
+     "text": "300+ RELEASED",
+     "bbox": [
+      300,
+      120,
+      780,
+      230
+     ],
+     "t0": 53.34,
+     "word": "300",
+     "motion": {
+      "fn": "counter_value",
+      "start_val": 0,
+      "end_val": 300,
+      "t1": 54.4
+     }
+    }
+   ],
+   "transition_out": "hard cut at 54.70s",
+   "ref_t": 54.4
+  },
+  {
+   "shot": 29,
+   "start": 54.7,
+   "end": 57.48,
+   "words": "From just four birds, the population climbed back to around 400.",
+   "ref_mirror": "Ref Shot 31 (54.8-57.4s): 4 on branch -> crowd cascade + 4->400 counter",
+   "why": "Starts with 4 birds on the branch, then explodes into a 400-bird forest recovery.",
+   "background": {
+    "file": "layout/bg/bg_tropical_branch.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "none"
+    }
+   },
+   "elements": [
+    {
+     "cast": "kestrel_perched_left.png",
+     "src": "characters/kestrel_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "mossy branch",
+     "feet_anchor": [
+      120,
+      983
+     ],
+     "head_top_px": [
+      130,
+      763
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 220,
+     "size_px": [
+      243,
+      421
+     ],
+     "bbox": [
+      20,
+      754,
+      263,
+      1175
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 54.7,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_perched_right.png",
+     "src": "characters/kestrel_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "mossy branch",
+     "feet_anchor": [
+      270,
+      990
+     ],
+     "head_top_px": [
+      260,
+      765
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 225,
+     "size_px": [
+      249,
+      430
+     ],
+     "bbox": [
+      124,
+      756,
+      373,
+      1186
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 54.75,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_perched_left.png",
+     "src": "characters/kestrel_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "mossy branch",
+     "feet_anchor": [
+      440,
+      975
+     ],
+     "head_top_px": [
+      450,
+      755
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 220,
+     "size_px": [
+      243,
+      421
+     ],
+     "bbox": [
+      340,
+      746,
+      583,
+      1167
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 54.800000000000004,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_perched_right.png",
+     "src": "characters/kestrel_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "mossy branch",
+     "feet_anchor": [
+      600,
+      910
+     ],
+     "head_top_px": [
+      590,
+      695
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 215,
+     "size_px": [
+      238,
+      411
+     ],
+     "bbox": [
+      460,
+      686,
+      698,
+      1097
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 54.85,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_perched_left.png",
+     "src": "characters/kestrel_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "mossy branch",
+     "feet_anchor": [
+      700,
+      800
+     ],
+     "head_top_px": [
+      709,
+      590
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 210,
+     "size_px": [
+      232,
+      402
+     ],
+     "bbox": [
+      604,
+      581,
+      836,
+      983
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 54.900000000000006,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_perched_right.png",
+     "src": "characters/kestrel_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "mossy branch",
+     "feet_anchor": [
+      860,
+      936
+     ],
+     "head_top_px": [
+      850,
+      716
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 220,
+     "size_px": [
+      243,
+      421
+     ],
+     "bbox": [
+      717,
+      707,
+      960,
+      1128
+     ],
+     "eyes": false,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 54.95,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_flight_left.png",
+     "src": "characters/kestrel_flight_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "forest canopy",
+     "feet_anchor": [
+      140,
+      380
+     ],
+     "head_top_px": [
+      185,
+      265
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 115,
+     "size_px": [
+      168,
+      126
+     ],
+     "bbox": [
+      127,
+      260,
+      295,
+      386
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 55.3,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_right.png",
+     "src": "characters/kestrel_flight_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "forest canopy",
+     "feet_anchor": [
+      330,
+      360
+     ],
+     "head_top_px": [
+      285,
+      245
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 115,
+     "size_px": [
+      168,
+      126
+     ],
+     "bbox": [
+      176,
+      240,
+      344,
+      366
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 55.349999999999994,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_left.png",
+     "src": "characters/kestrel_flight_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "forest canopy",
+     "feet_anchor": [
+      540,
+      370
+     ],
+     "head_top_px": [
+      585,
+      255
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 115,
+     "size_px": [
+      168,
+      126
+     ],
+     "bbox": [
+      527,
+      250,
+      695,
+      376
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 55.4,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_right.png",
+     "src": "characters/kestrel_flight_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "forest canopy",
+     "feet_anchor": [
+      740,
+      355
+     ],
+     "head_top_px": [
+      695,
+      240
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 115,
+     "size_px": [
+      168,
+      126
+     ],
+     "bbox": [
+      586,
+      235,
+      754,
+      361
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 55.449999999999996,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_left.png",
+     "src": "characters/kestrel_flight_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "forest canopy",
+     "feet_anchor": [
+      910,
+      390
+     ],
+     "head_top_px": [
+      955,
+      275
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 115,
+     "size_px": [
+      168,
+      126
+     ],
+     "bbox": [
+      897,
+      270,
+      1065,
+      396
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 55.5,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_right.png",
+     "src": "characters/kestrel_flight_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "forest canopy",
+     "feet_anchor": [
+      185,
+      540
+     ],
+     "head_top_px": [
+      138,
+      420
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 120,
+     "size_px": [
+      175,
+      132
+     ],
+     "bbox": [
+      24,
+      414,
+      199,
+      546
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 55.55,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_left.png",
+     "src": "characters/kestrel_flight_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "forest canopy",
+     "feet_anchor": [
+      360,
+      520
+     ],
+     "head_top_px": [
+      407,
+      400
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 120,
+     "size_px": [
+      175,
+      132
+     ],
+     "bbox": [
+      346,
+      394,
+      521,
+      526
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 55.599999999999994,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_right.png",
+     "src": "characters/kestrel_flight_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "forest canopy",
+     "feet_anchor": [
+      550,
+      535
+     ],
+     "head_top_px": [
+      503,
+      415
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 120,
+     "size_px": [
+      175,
+      132
+     ],
+     "bbox": [
+      389,
+      409,
+      564,
+      541
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 55.65,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_left.png",
+     "src": "characters/kestrel_flight_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "forest canopy",
+     "feet_anchor": [
+      750,
+      515
+     ],
+     "head_top_px": [
+      797,
+      395
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 120,
+     "size_px": [
+      175,
+      132
+     ],
+     "bbox": [
+      736,
+      389,
+      911,
+      521
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 55.699999999999996,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_right.png",
+     "src": "characters/kestrel_flight_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "forest canopy",
+     "feet_anchor": [
+      920,
+      550
+     ],
+     "head_top_px": [
+      873,
+      430
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 120,
+     "size_px": [
+      175,
+      132
+     ],
+     "bbox": [
+      759,
+      424,
+      934,
+      556
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 55.75,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_left.png",
+     "src": "characters/kestrel_flight_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "forest canopy",
+     "feet_anchor": [
+      200,
+      690
+     ],
+     "head_top_px": [
+      248,
+      565
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 125,
+     "size_px": [
+      183,
+      137
+     ],
+     "bbox": [
+      185,
+      559,
+      368,
+      696
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 55.8,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_right.png",
+     "src": "characters/kestrel_flight_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "forest canopy",
+     "feet_anchor": [
+      460,
+      675
+     ],
+     "head_top_px": [
+      411,
+      550
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 125,
+     "size_px": [
+      183,
+      137
+     ],
+     "bbox": [
+      292,
+      544,
+      475,
+      681
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 55.849999999999994,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    },
+    {
+     "cast": "kestrel_flight_left.png",
+     "src": "characters/kestrel_flight_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "forest canopy",
+     "feet_anchor": [
+      860,
+      685
+     ],
+     "head_top_px": [
+      908,
+      560
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 125,
+     "size_px": [
+      183,
+      137
+     ],
+     "bbox": [
+      845,
+      554,
+      1028,
+      691
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 55.9,
+      "duration": 0.18,
+      "overshoot": 1.2
+     },
+     "airborne": true
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "counter_badge",
+     "text": "4 -> 400",
+     "bbox": [
+      320,
+      120,
+      760,
+      230
+     ],
+     "t0": 55.04,
+     "word": "four",
+     "motion": {
+      "fn": "counter_value",
+      "start_val": 4,
+      "end_val": 400,
+      "t0": 56.06,
+      "t1": 57.22
+     }
+    }
+   ],
+   "transition_out": "smooth 2D zoom-in at 57.48s",
+   "ref_t": 57.1
+  },
+  {
+   "shot": 30,
+   "start": 57.48,
+   "end": 59.93,
+   "words": "And every survivor owes its life to one stubborn team.",
+   "ref_mirror": "Ref Shot 32 (57.4-59.0s): Smooth zoom-in on hero + eye blink + no CTA",
+   "why": "Ends with a warm, centered hero closeup, blink at 58.52s, and zero CTA.",
+   "background": {
+    "file": "layout/bg/bg_tropical_branch.jpg",
+    "treatment": "sharp",
+    "camera": {
+     "fn": "camera_2d",
+     "t0": 57.48,
+     "duration": 0.28,
+     "zoom0": 1.0,
+     "zoom1": 1.25
+    }
+   },
+   "elements": [
+    {
+     "cast": "kestrel_perched_closeup_right.png",
+     "src": "characters/kestrel_perched_closeup_right.png",
+     "role": "hero",
+     "facing": "right",
+     "surface": "mossy branch center (y=934)",
+     "feet_anchor": [
+      540,
+      934
+     ],
+     "head_top_px": [
+      533,
+      464
+     ],
+     "eye_centers_px": [
+      [
+       564,
+       527
+      ]
+     ],
+     "height_m": 0.25,
+     "body_height_px": 470,
+     "size_px": [
+      328,
+      501
+     ],
+     "bbox": [
+      427,
+      450,
+      755,
+      951
+     ],
+     "eyes": true,
+     "layer": 2,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "eye_state",
+      "t0": 57.48,
+      "blink_times": [
+       58.52
+      ],
+      "word": "life",
+      "with": "idle_bob"
+     }
+    },
+    {
+     "cast": "kestrel_perched_right.png",
+     "src": "characters/kestrel_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "mossy branch",
+     "feet_anchor": [
+      140,
+      985
+     ],
+     "head_top_px": [
+      130,
+      775
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 210,
+     "size_px": [
+      232,
+      402
+     ],
+     "bbox": [
+      3,
+      766,
+      235,
+      1168
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 57.48,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_perched_right.png",
+     "src": "characters/kestrel_perched_right.png",
+     "role": "crowd",
+     "facing": "right",
+     "surface": "mossy branch",
+     "feet_anchor": [
+      300,
+      987
+     ],
+     "head_top_px": [
+      290,
+      772
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 215,
+     "size_px": [
+      238,
+      411
+     ],
+     "bbox": [
+      160,
+      763,
+      398,
+      1174
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 57.54,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_perched_left.png",
+     "src": "characters/kestrel_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "mossy branch",
+     "feet_anchor": [
+      830,
+      923
+     ],
+     "head_top_px": [
+      839,
+      713
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 210,
+     "size_px": [
+      232,
+      402
+     ],
+     "bbox": [
+      734,
+      704,
+      966,
+      1106
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 57.599999999999994,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    },
+    {
+     "cast": "kestrel_perched_left.png",
+     "src": "characters/kestrel_perched_left.png",
+     "role": "crowd",
+     "facing": "left",
+     "surface": "mossy branch",
+     "feet_anchor": [
+      930,
+      965
+     ],
+     "head_top_px": [
+      940,
+      760
+     ],
+     "eye_centers_px": [],
+     "height_m": 0.25,
+     "body_height_px": 205,
+     "size_px": [
+      227,
+      392
+     ],
+     "bbox": [
+      837,
+      751,
+      1064,
+      1143
+     ],
+     "eyes": false,
+     "layer": 1,
+     "opacity": 1.0,
+     "motion": {
+      "fn": "pop_scale",
+      "t0": 57.66,
+      "duration": 0.18,
+      "overshoot": 1.2
+     }
+    }
+   ],
+   "props": [],
+   "graphics": [
+    {
+     "type": "callout_badge",
+     "text": "SAVED FROM 4",
+     "bbox": [
+      300,
+      120,
+      780,
+      230
+     ],
+     "t0": 59.02,
+     "word": "one",
+     "motion": {
+      "fn": "pop_scale"
+     }
+    }
+   ],
+   "transition_out": "end of video at 59.93s",
+   "ref_t": 58.6
+  }
+ ]
+}

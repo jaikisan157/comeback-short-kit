@@ -1,0 +1,19 @@
+{
+  "source": "assets/kestrel/globe/space_stars.jpg",
+  "image": "layout/bg/space_9x16.jpg",
+  "size": [
+    1080,
+    1920
+  ],
+  "crop": [
+    295,
+    0,
+    689,
+    1225
+  ],
+  "horizon_y": null,
+  "ground": [],
+  "perches": [],
+  "scale": [],
+  "notes": "Deep space star/galaxy field cropped to 9:16 and upscaled to 1080x1920 with LANCZOS."
+}

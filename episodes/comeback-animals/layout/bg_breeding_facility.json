@@ -1,0 +1,88 @@
+{
+  "source": "assets/ferret/bg_breeding_facility.jpg",
+  "image": "layout/bg/bg_breeding_facility.jpg",
+  "size": [
+    1080,
+    1920
+  ],
+  "crop": [
+    2000,
+    0,
+    2410,
+    4284
+  ],
+  "horizon_y": null,
+  "ground": [
+    [
+      [
+        60,
+        1760
+      ],
+      [
+        720,
+        1520
+      ],
+      [
+        1080,
+        1650
+      ],
+      [
+        1080,
+        1890
+      ],
+      [
+        350,
+        1920
+      ],
+      [
+        60,
+        1840
+      ]
+    ],
+    [
+      [
+        520,
+        1320
+      ],
+      [
+        780,
+        1300
+      ],
+      [
+        900,
+        1340
+      ]
+    ]
+  ],
+  "perches": [
+    [
+      540,
+      1680
+    ],
+    [
+      340,
+      1730
+    ],
+    [
+      760,
+      1610
+    ],
+    [
+      680,
+      1315
+    ]
+  ],
+  "scale": [
+    {
+      "x": 540,
+      "y": 1680,
+      "px_per_m": 650
+    },
+    {
+      "x": 680,
+      "y": 1315,
+      "px_per_m": 450
+    }
+  ],
+  "notes": "Indoor veterinary/breeding clinic. Blue examination table surface in lower third (y=1520-1890) and steel side tray at y=1315."
+}

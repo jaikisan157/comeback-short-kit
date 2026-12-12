@@ -1,0 +1,101 @@
+{
+  "source": "assets/condor/bg_aviary.jpg",
+  "image": "layout/bg/bg_aviary.jpg",
+  "size": [
+    1080,
+    1920
+  ],
+  "crop": [
+    550,
+    0,
+    1822,
+    3240
+  ],
+  "horizon_y": null,
+  "ground": [
+    [
+      [
+        0,
+        1160
+      ],
+      [
+        180,
+        1060
+      ],
+      [
+        340,
+        820
+      ],
+      [
+        520,
+        740
+      ],
+      [
+        720,
+        780
+      ],
+      [
+        920,
+        920
+      ],
+      [
+        1080,
+        1040
+      ]
+    ],
+    [
+      [
+        0,
+        1460
+      ],
+      [
+        200,
+        1440
+      ],
+      [
+        320,
+        1520
+      ]
+    ]
+  ],
+  "perches": [
+    [
+      520,
+      740
+    ],
+    [
+      660,
+      765
+    ],
+    [
+      380,
+      800
+    ],
+    [
+      820,
+      860
+    ],
+    [
+      220,
+      1030
+    ]
+  ],
+  "scale": [
+    {
+      "x": 540,
+      "y": 745,
+      "px_per_m": 420
+    },
+    {
+      "x": 220,
+      "y": 1030,
+      "px_per_m": 460
+    },
+    {
+      "x": 200,
+      "y": 1460,
+      "px_per_m": 540
+    }
+  ],
+  "notes": "Rocky outcrop inside aviary mesh. Main boulder top edge around y=740-1040 is primary perch for hero and crowd condors."
+}

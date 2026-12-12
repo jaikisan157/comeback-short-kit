@@ -1,0 +1,81 @@
+{
+  "source": "assets/ferret/bg_ranch.jpg",
+  "image": "layout/bg/bg_ranch.jpg",
+  "size": [
+    1080,
+    1920
+  ],
+  "crop": [
+    1200,
+    0,
+    2585,
+    4596
+  ],
+  "horizon_y": 1180,
+  "ground": [
+    [
+      [
+        0,
+        1450
+      ],
+      [
+        1080,
+        1450
+      ],
+      [
+        1080,
+        1920
+      ],
+      [
+        0,
+        1920
+      ]
+    ],
+    [
+      [
+        0,
+        1620
+      ],
+      [
+        1080,
+        1620
+      ]
+    ]
+  ],
+  "perches": [
+    [
+      240,
+      1600
+    ],
+    [
+      540,
+      1620
+    ],
+    [
+      820,
+      1600
+    ],
+    [
+      380,
+      1740
+    ]
+  ],
+  "scale": [
+    {
+      "x": 540,
+      "y": 1450,
+      "px_per_m": 65
+    },
+    {
+      "x": 540,
+      "y": 1600,
+      "px_per_m": 180
+    },
+    {
+      "x": 540,
+      "y": 1800,
+      "px_per_m": 380
+    }
+  ],
+  "notes": "Wyoming wooden ranch barn with snow-capped mountains behind. Open dirt/grass yard from y=1450 to 1920."
+}

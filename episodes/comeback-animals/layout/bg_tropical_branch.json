@@ -1,0 +1,87 @@
+{
+  "source": "assets/kestrel/bg/bg_tropical_branch.jpg",
+  "image": "layout/bg/bg_tropical_branch.jpg",
+  "size": [
+    1080,
+    1920
+  ],
+  "crop": [
+    380,
+    0,
+    600,
+    1067
+  ],
+  "horizon_y": null,
+  "ground": [
+    [
+      [
+        0,
+        970
+      ],
+      [
+        220,
+        995
+      ],
+      [
+        440,
+        975
+      ],
+      [
+        600,
+        910
+      ],
+      [
+        700,
+        800
+      ],
+      [
+        800,
+        910
+      ],
+      [
+        960,
+        980
+      ],
+      [
+        1080,
+        1030
+      ]
+    ]
+  ],
+  "perches": [
+    [
+      240,
+      990
+    ],
+    [
+      460,
+      970
+    ],
+    [
+      700,
+      800
+    ],
+    [
+      880,
+      945
+    ],
+    [
+      1000,
+      1000
+    ]
+  ],
+  "scale": [
+    {
+      "x": 460,
+      "y": 970,
+      "px_per_m": 2300
+    },
+    {
+      "x": 700,
+      "y": 800,
+      "px_per_m": 2300
+    }
+  ],
+  "branch_thickness_px": 140,
+  "notes": "Close-up mossy horizontal branch (upscaled 1.80x with LANCZOS). Branch thickness ~140 px (120-220 px at mossy tuft). Top edge polyline at y=800-1030."
+}

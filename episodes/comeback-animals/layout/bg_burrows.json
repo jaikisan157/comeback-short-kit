@@ -1,0 +1,101 @@
+{
+  "source": "assets/ferret/bg_burrows.jpg",
+  "image": "layout/bg/bg_burrows.jpg",
+  "size": [
+    1080,
+    1920
+  ],
+  "crop": [
+    312,
+    0,
+    3375,
+    6000
+  ],
+  "horizon_y": null,
+  "ground": [
+    [
+      [
+        0,
+        200
+      ],
+      [
+        1080,
+        200
+      ],
+      [
+        1080,
+        1920
+      ],
+      [
+        0,
+        1920
+      ]
+    ],
+    [
+      [
+        320,
+        1080
+      ],
+      [
+        460,
+        1140
+      ],
+      [
+        640,
+        1120
+      ],
+      [
+        760,
+        1020
+      ]
+    ]
+  ],
+  "perches": [
+    [
+      520,
+      1110
+    ],
+    [
+      380,
+      1090
+    ],
+    [
+      660,
+      1080
+    ],
+    [
+      240,
+      820
+    ],
+    [
+      820,
+      860
+    ],
+    [
+      280,
+      1420
+    ],
+    [
+      780,
+      1460
+    ]
+  ],
+  "scale": [
+    {
+      "x": 540,
+      "y": 600,
+      "px_per_m": 1100
+    },
+    {
+      "x": 520,
+      "y": 1110,
+      "px_per_m": 1350
+    },
+    {
+      "x": 540,
+      "y": 1600,
+      "px_per_m": 1550
+    }
+  ],
+  "notes": "Steep downward view of prairie dog burrow opening in sandy soil. Lower burrow lip at y=1080-1140 for peeking ferrets."
+}

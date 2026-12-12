@@ -1,0 +1,9 @@
+__pycache__/
+assets/
+GPU_BUSY.txt
+*.log
+episodes/*/ref/
+episodes/*/raw/
+episodes/*/build/*
+!episodes/*/build/staging_final.json
+!episodes/*/build/props/

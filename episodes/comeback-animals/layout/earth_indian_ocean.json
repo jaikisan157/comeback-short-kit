@@ -1,0 +1,36 @@
+{
+  "source": "assets/kestrel/globe/earth_indian_ocean.jpg",
+  "image": "layout/bg/earth_indian_ocean.png",
+  "size": [
+    1920,
+    1920
+  ],
+  "crop": [
+    0,
+    0,
+    1920,
+    1920
+  ],
+  "horizon_y": null,
+  "ground": [],
+  "perches": [],
+  "scale": [],
+  "globe": {
+    "center": [
+      959.5,
+      959.5
+    ],
+    "radius": 800.0,
+    "rx": 800.0,
+    "ry": 800.0,
+    "landmarks": {
+      "mauritius": {
+        "x": 950,
+        "y": 1205,
+        "visible": true,
+        "notes": "20.3S 57.5E, ~900 km east of Madagascar"
+      }
+    }
+  },
+  "notes": "Transparent round cutout of Earth centered on the Indian Ocean. Mauritius at (950, 1205)."
+}

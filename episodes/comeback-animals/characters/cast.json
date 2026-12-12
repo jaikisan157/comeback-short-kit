@@ -1,0 +1,585 @@
+{
+ "condor_perched_right.png": {
+  "src": "characters/condor_perched_right.png",
+  "eyes_file": "characters/condor_perched_right_eyes.png",
+  "feet": [
+   688,
+   937
+  ],
+  "head_top": [
+   974,
+   25
+  ],
+  "height_m": 1.2,
+  "facing": "right",
+  "eyes": [
+   {
+    "x": 1018,
+    "y": 69,
+    "r": 34
+   }
+  ],
+  "notes": "Adult California condor perched; feet at bottom of talons."
+ },
+ "kestrel_perched_left.png": {
+  "src": "characters/kestrel_perched_left.png",
+  "eyes_file": "characters/kestrel_perched_left_eyes.png",
+  "feet": [
+   324,
+   742
+  ],
+  "head_top": [
+   357,
+   30
+  ],
+  "height_m": 0.25,
+  "facing": "left",
+  "eyes": [
+   {
+    "x": 378,
+    "y": 76,
+    "r": 36
+   }
+  ],
+  "notes": "Mauritius kestrel perched with stick removed; feet anchor at talons."
+ },
+ "ferret_standing_left.png": {
+  "src": "characters/ferret_standing_left.png",
+  "eyes_file": "characters/ferret_standing_left_eyes.png",
+  "feet": [
+   1141,
+   950
+  ],
+  "head_top": [
+   1059,
+   30
+  ],
+  "height_m": 0.2,
+  "facing": "left",
+  "eyes": [
+   {
+    "x": 1016,
+    "y": 194,
+    "r": 48
+   }
+  ],
+  "notes": "Black-footed ferret standing."
+ },
+ "condor_perched_left.png": {
+  "src": "characters/condor_perched_left.png",
+  "eyes_file": "characters/condor_perched_left_eyes.png",
+  "feet": [
+   463,
+   937
+  ],
+  "head_top": [
+   177,
+   25
+  ],
+  "height_m": 1.2,
+  "facing": "left",
+  "eyes": [
+   {
+    "x": 134,
+    "y": 69,
+    "r": 34
+   }
+  ],
+  "notes": "Adult California condor perched; feet at bottom of talons."
+ },
+ "kestrel_perched_right.png": {
+  "src": "characters/kestrel_perched_right.png",
+  "feet": [
+   463,
+   742
+  ],
+  "head_top": [
+   429,
+   30
+  ],
+  "height_m": 0.25,
+  "facing": "right",
+  "eyes": [
+   {
+    "x": 410,
+    "y": 76,
+    "r": 36
+   }
+  ],
+  "notes": "Mauritius kestrel perched with stick removed; feet anchor at talons."
+ },
+ "condor_flying_right.png": {
+  "src": "characters/condor_flying_right.png",
+  "eyes_file": "characters/condor_flying_right_eyes.png",
+  "feet": [
+   646,
+   1511
+  ],
+  "head_top": [
+   468,
+   572
+  ],
+  "height_m": 2.8,
+  "facing": "right",
+  "eyes": [
+   {
+    "x": 574,
+    "y": 865,
+    "r": 12
+   }
+  ],
+  "notes": "Flying condor (2.8m wingspan vertical height)."
+ },
+ "condor_chick_left.png": {
+  "src": "characters/condor_chick_left.png",
+  "eyes_file": "characters/condor_chick_left_eyes.png",
+  "feet": [
+   448,
+   680
+  ],
+  "head_top": [
+   185,
+   24
+  ],
+  "height_m": 0.45,
+  "facing": "left",
+  "eyes": [
+   {
+    "x": 266,
+    "y": 92,
+    "r": 34
+   }
+  ],
+  "notes": "Standing condor chick."
+ },
+ "condor_puppet_arm.png": {
+  "src": "characters/condor_puppet_arm.png",
+  "feet": [
+   327,
+   1217
+  ],
+  "head_top": [
+   1457,
+   27
+  ],
+  "height_m": 0.65,
+  "facing": "right",
+  "eyes": [
+   {
+    "x": 1336,
+    "y": 112,
+    "r": 40
+   }
+  ],
+  "notes": "Human arm wearing condor feeding puppet (no human face)."
+ },
+ "condor_flying_left.png": {
+  "src": "characters/condor_flying_left.png",
+  "feet": [
+   150,
+   1511
+  ],
+  "head_top": [
+   328,
+   572
+  ],
+  "height_m": 2.8,
+  "facing": "left",
+  "eyes": [
+   {
+    "x": 223,
+    "y": 865,
+    "r": 12
+   }
+  ],
+  "notes": "Flying condor (2.8m wingspan vertical height)."
+ },
+ "ferret_standing_right.png": {
+  "src": "characters/ferret_standing_right.png",
+  "eyes_file": "characters/ferret_standing_right_eyes.png",
+  "feet": [
+   316,
+   950
+  ],
+  "head_top": [
+   398,
+   30
+  ],
+  "height_m": 0.2,
+  "facing": "right",
+  "eyes": [
+   {
+    "x": 442,
+    "y": 194,
+    "r": 48
+   }
+  ],
+  "notes": "Black-footed ferret standing."
+ },
+ "ferret_peeking_left.png": {
+  "src": "characters/ferret_peeking_left.png",
+  "eyes_file": "characters/ferret_peeking_left_eyes.png",
+  "feet": [
+   824,
+   543
+  ],
+  "head_top": [
+   167,
+   33
+  ],
+  "height_m": 0.18,
+  "facing": "left",
+  "eyes": [
+   {
+    "x": 162,
+    "y": 85,
+    "r": 32
+   }
+  ],
+  "notes": "Ferret peeking from burrow (bottom edge aligns to burrow rim)."
+ },
+ "dog_walking_right.png": {
+  "src": "characters/dog_walking_right.png",
+  "eyes_file": "characters/dog_walking_right_eyes.png",
+  "feet": [
+   1096,
+   1105
+  ],
+  "head_top": [
+   1421,
+   24
+  ],
+  "height_m": 0.55,
+  "facing": "right",
+  "eyes": [
+   {
+    "x": 1434,
+    "y": 233,
+    "r": 62
+   }
+  ],
+  "notes": "Cattle dog walking (~0.5m shoulder)."
+ },
+ "ferret_walking_right.png": {
+  "src": "characters/ferret_walking_right.png",
+  "eyes_file": "characters/ferret_walking_right_eyes.png",
+  "feet": [
+   285,
+   230
+  ],
+  "head_top": [
+   504,
+   37
+  ],
+  "height_m": 0.15,
+  "facing": "right",
+  "eyes": [
+   {
+    "x": 508,
+    "y": 66,
+    "r": 17
+   }
+  ],
+  "notes": "Black-footed ferret walking."
+ },
+ "ferret_peeking_right.png": {
+  "src": "characters/ferret_peeking_right.png",
+  "feet": [
+   434,
+   543
+  ],
+  "head_top": [
+   1091,
+   33
+  ],
+  "height_m": 0.18,
+  "facing": "right",
+  "eyes": [
+   {
+    "x": 1098,
+    "y": 85,
+    "r": 32
+   }
+  ],
+  "notes": "Ferret peeking from burrow (bottom edge aligns to burrow rim)."
+ },
+ "ferret_walking_left.png": {
+  "src": "characters/ferret_walking_left.png",
+  "feet": [
+   289,
+   230
+  ],
+  "head_top": [
+   69,
+   37
+  ],
+  "height_m": 0.15,
+  "facing": "left",
+  "eyes": [
+   {
+    "x": 67,
+    "y": 66,
+    "r": 17
+   }
+  ],
+  "notes": "Black-footed ferret walking."
+ },
+ "vet_holding_ferret.png": {
+  "src": "characters/vet_holding_ferret.png",
+  "eyes_file": "characters/vet_holding_ferret_eyes.png",
+  "feet": [
+   676,
+   927
+  ],
+  "head_top": [
+   686,
+   30
+  ],
+  "height_m": 0.25,
+  "facing": "right",
+  "eyes": [
+   {
+    "x": 788,
+    "y": 238,
+    "r": 48
+   }
+  ],
+  "notes": "Gloved hands holding ferret (no human face)."
+ },
+ "ferret_kits_left.png": {
+  "src": "characters/ferret_kits_left.png",
+  "feet": [
+   359,
+   815
+  ],
+  "head_top": [
+   520,
+   92
+  ],
+  "height_m": 0.12,
+  "facing": "left",
+  "eyes": [
+   {
+    "x": 264,
+    "y": 518,
+    "r": 58
+   },
+   {
+    "x": 428,
+    "y": 508,
+    "r": 58
+   }
+  ],
+  "notes": "Ferret kits; leftover grey blob removed."
+ },
+ "ferret_kits_right.png": {
+  "src": "characters/ferret_kits_right.png",
+  "feet": [
+   790,
+   815
+  ],
+  "head_top": [
+   629,
+   92
+  ],
+  "height_m": 0.12,
+  "facing": "right",
+  "eyes": [
+   {
+    "x": 886,
+    "y": 518,
+    "r": 58
+   },
+   {
+    "x": 722,
+    "y": 508,
+    "r": 58
+   }
+  ],
+  "notes": "Ferret kits; leftover grey blob removed."
+ },
+ "kestrel_perched_closeup_right.png": {
+  "src": "characters/kestrel_perched_closeup_right.png",
+  "eyes_file": "characters/kestrel_perched_closeup_right_eyes.png",
+  "feet": [
+   252,
+   1078
+  ],
+  "head_top": [
+   235,
+   32
+  ],
+  "height_m": 0.25,
+  "facing": "right",
+  "eyes": [
+   {
+    "x": 304,
+    "y": 172,
+    "r": 48
+   }
+  ],
+  "notes": "Kestrel perched closeup (cropped at lower chest)."
+ },
+ "kestrel_perched_closeup_left.png": {
+  "src": "characters/kestrel_perched_closeup_left.png",
+  "eyes_file": "characters/kestrel_perched_closeup_left_eyes.png",
+  "feet": [
+   477,
+   1078
+  ],
+  "head_top": [
+   493,
+   32
+  ],
+  "height_m": 0.25,
+  "facing": "left",
+  "eyes": [
+   {
+    "x": 426,
+    "y": 172,
+    "r": 48
+   }
+  ],
+  "notes": "Kestrel perched closeup (cropped at lower chest)."
+ },
+ "kestrel_egg_1.png": {
+  "src": "characters/kestrel_egg_1.png",
+  "feet": [
+   626,
+   909
+  ],
+  "head_top": [
+   618,
+   26
+  ],
+  "height_m": 0.04,
+  "facing": "left",
+  "eyes": [],
+  "notes": "Speckled kestrel egg."
+ },
+ "gloved_hand_egg.png": {
+  "src": "characters/gloved_hand_egg.png",
+  "feet": [
+   444,
+   681
+  ],
+  "head_top": [
+   529,
+   25
+  ],
+  "height_m": 0.18,
+  "facing": "left",
+  "eyes": [],
+  "notes": "Gloved hand holding egg (no human face)."
+ },
+ "kestrel_chick_right.png": {
+  "src": "characters/kestrel_chick_right.png",
+  "eyes_file": "characters/kestrel_chick_right_eyes.png",
+  "feet": [
+   545,
+   818
+  ],
+  "head_top": [
+   517,
+   26
+  ],
+  "height_m": 0.14,
+  "facing": "right",
+  "eyes": [
+   {
+    "x": 624,
+    "y": 118,
+    "r": 40
+   },
+   {
+    "x": 491,
+    "y": 167,
+    "r": 40
+   }
+  ],
+  "notes": "Kestrel chick standing."
+ },
+ "nest_box.png": {
+  "src": "characters/nest_box.png",
+  "feet": [
+   583,
+   1491
+  ],
+  "head_top": [
+   761,
+   27
+  ],
+  "height_m": 0.45,
+  "facing": "left",
+  "eyes": [],
+  "notes": "Wooden kestrel nest box."
+ },
+ "kestrel_egg_2.png": {
+  "src": "characters/kestrel_egg_2.png",
+  "feet": [
+   594,
+   897
+  ],
+  "head_top": [
+   589,
+   28
+  ],
+  "height_m": 0.04,
+  "facing": "left",
+  "eyes": [],
+  "notes": "Speckled kestrel egg."
+ },
+ "kestrel_flight_right.png": {
+  "src": "characters/kestrel_flight_right.png",
+  "eyes_file": "characters/kestrel_flight_right_eyes.png",
+  "feet": [
+   743,
+   580
+  ],
+  "head_top": [
+   527,
+   26
+  ],
+  "height_m": 0.25,
+  "facing": "right",
+  "eyes": [
+   {
+    "x": 555,
+    "y": 54,
+    "r": 15
+   },
+   {
+    "x": 504,
+    "y": 54,
+    "r": 15
+   }
+  ],
+  "notes": "Kestrel in flight; stray alpha specks cleaned."
+ },
+ "kestrel_flight_left.png": {
+  "src": "characters/kestrel_flight_left.png",
+  "feet": [
+   65,
+   580
+  ],
+  "head_top": [
+   281,
+   26
+  ],
+  "height_m": 0.25,
+  "facing": "left",
+  "eyes": [
+   {
+    "x": 254,
+    "y": 54,
+    "r": 15
+   },
+   {
+    "x": 305,
+    "y": 54,
+    "r": 15
+   }
+  ],
+  "notes": "Kestrel in flight; stray alpha specks cleaned."
+ }
+}

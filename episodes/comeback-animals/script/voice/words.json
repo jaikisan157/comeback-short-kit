@@ -1,0 +1,1112 @@
+[
+  {
+    "w": "Scientists",
+    "start": 0.0,
+    "end": 0.32
+  },
+  {
+    "w": "thought",
+    "start": 0.32,
+    "end": 0.6
+  },
+  {
+    "w": "these",
+    "start": 0.6,
+    "end": 0.76
+  },
+  {
+    "w": "three",
+    "start": 0.76,
+    "end": 0.98
+  },
+  {
+    "w": "animals",
+    "start": 0.98,
+    "end": 1.22
+  },
+  {
+    "w": "were",
+    "start": 1.22,
+    "end": 1.34
+  },
+  {
+    "w": "basically",
+    "start": 1.34,
+    "end": 1.66
+  },
+  {
+    "w": "already",
+    "start": 1.66,
+    "end": 1.92
+  },
+  {
+    "w": "gone",
+    "start": 1.92,
+    "end": 2.12
+  },
+  {
+    "w": "First",
+    "start": 2.4,
+    "end": 2.56
+  },
+  {
+    "w": "the",
+    "start": 2.76,
+    "end": 2.78
+  },
+  {
+    "w": "California",
+    "start": 2.78,
+    "end": 3.04
+  },
+  {
+    "w": "condor",
+    "start": 3.04,
+    "end": 3.4
+  },
+  {
+    "w": "North",
+    "start": 3.6,
+    "end": 3.7
+  },
+  {
+    "w": "America's",
+    "start": 3.7,
+    "end": 4.08
+  },
+  {
+    "w": "largest",
+    "start": 4.08,
+    "end": 4.28
+  },
+  {
+    "w": "flying",
+    "start": 4.28,
+    "end": 4.56
+  },
+  {
+    "w": "bird",
+    "start": 4.56,
+    "end": 4.78
+  },
+  {
+    "w": "with",
+    "start": 4.96,
+    "end": 5.12
+  },
+  {
+    "w": "a",
+    "start": 5.12,
+    "end": 5.2
+  },
+  {
+    "w": "nearly",
+    "start": 5.2,
+    "end": 5.34
+  },
+  {
+    "w": "10-foot",
+    "start": 5.34,
+    "end": 5.82
+  },
+  {
+    "w": "wingspan",
+    "start": 5.82,
+    "end": 6.18
+  },
+  {
+    "w": "By",
+    "start": 6.44,
+    "end": 6.54
+  },
+  {
+    "w": "1982",
+    "start": 6.54,
+    "end": 6.88
+  },
+  {
+    "w": "only",
+    "start": 7.44,
+    "end": 7.6
+  },
+  {
+    "w": "22",
+    "start": 7.6,
+    "end": 7.94
+  },
+  {
+    "w": "remained",
+    "start": 7.94,
+    "end": 8.22
+  },
+  {
+    "w": "in",
+    "start": 8.22,
+    "end": 8.4
+  },
+  {
+    "w": "the",
+    "start": 8.4,
+    "end": 8.46
+  },
+  {
+    "w": "wild",
+    "start": 8.46,
+    "end": 8.6
+  },
+  {
+    "w": "In",
+    "start": 8.9,
+    "end": 8.98
+  },
+  {
+    "w": "1987",
+    "start": 8.98,
+    "end": 9.34
+  },
+  {
+    "w": "biologists",
+    "start": 9.76,
+    "end": 10.0
+  },
+  {
+    "w": "captured",
+    "start": 10.0,
+    "end": 10.32
+  },
+  {
+    "w": "the",
+    "start": 10.32,
+    "end": 10.48
+  },
+  {
+    "w": "last",
+    "start": 10.48,
+    "end": 10.7
+  },
+  {
+    "w": "wild",
+    "start": 10.7,
+    "end": 10.92
+  },
+  {
+    "w": "condor",
+    "start": 10.92,
+    "end": 11.3
+  },
+  {
+    "w": "leaving",
+    "start": 11.54,
+    "end": 11.74
+  },
+  {
+    "w": "just",
+    "start": 11.74,
+    "end": 11.88
+  },
+  {
+    "w": "27",
+    "start": 11.88,
+    "end": 12.36
+  },
+  {
+    "w": "in",
+    "start": 12.36,
+    "end": 12.48
+  },
+  {
+    "w": "zoos",
+    "start": 12.48,
+    "end": 12.82
+  },
+  {
+    "w": "To",
+    "start": 13.1,
+    "end": 13.18
+  },
+  {
+    "w": "stop",
+    "start": 13.18,
+    "end": 13.32
+  },
+  {
+    "w": "chicks",
+    "start": 13.32,
+    "end": 13.48
+  },
+  {
+    "w": "bonding",
+    "start": 13.48,
+    "end": 13.7
+  },
+  {
+    "w": "with",
+    "start": 13.7,
+    "end": 13.86
+  },
+  {
+    "w": "humans",
+    "start": 13.86,
+    "end": 14.0
+  },
+  {
+    "w": "keepers",
+    "start": 14.34,
+    "end": 14.54
+  },
+  {
+    "w": "fed",
+    "start": 14.54,
+    "end": 14.68
+  },
+  {
+    "w": "them",
+    "start": 14.68,
+    "end": 14.78
+  },
+  {
+    "w": "with",
+    "start": 14.78,
+    "end": 14.86
+  },
+  {
+    "w": "condor",
+    "start": 14.86,
+    "end": 15.12
+  },
+  {
+    "w": "hand",
+    "start": 15.12,
+    "end": 15.24
+  },
+  {
+    "w": "puppets",
+    "start": 15.24,
+    "end": 15.48
+  },
+  {
+    "w": "Today",
+    "start": 15.82,
+    "end": 15.96
+  },
+  {
+    "w": "over",
+    "start": 16.24,
+    "end": 16.36
+  },
+  {
+    "w": "600",
+    "start": 16.36,
+    "end": 16.58
+  },
+  {
+    "w": "condors",
+    "start": 16.58,
+    "end": 16.96
+  },
+  {
+    "w": "exist",
+    "start": 16.96,
+    "end": 17.22
+  },
+  {
+    "w": "with",
+    "start": 17.52,
+    "end": 17.6
+  },
+  {
+    "w": "nearly",
+    "start": 17.6,
+    "end": 17.82
+  },
+  {
+    "w": "400",
+    "start": 17.82,
+    "end": 18.18
+  },
+  {
+    "w": "soaring",
+    "start": 18.18,
+    "end": 18.46
+  },
+  {
+    "w": "free",
+    "start": 18.46,
+    "end": 18.64
+  },
+  {
+    "w": "The",
+    "start": 18.96,
+    "end": 19.04
+  },
+  {
+    "w": "black-footed",
+    "start": 19.04,
+    "end": 19.42
+  },
+  {
+    "w": "ferret",
+    "start": 19.42,
+    "end": 19.62
+  },
+  {
+    "w": "had",
+    "start": 19.62,
+    "end": 19.76
+  },
+  {
+    "w": "an",
+    "start": 19.76,
+    "end": 19.84
+  },
+  {
+    "w": "even",
+    "start": 19.84,
+    "end": 20.06
+  },
+  {
+    "w": "wilder",
+    "start": 20.06,
+    "end": 20.38
+  },
+  {
+    "w": "comeback",
+    "start": 20.38,
+    "end": 20.6
+  },
+  {
+    "w": "Declared",
+    "start": 20.96,
+    "end": 21.22
+  },
+  {
+    "w": "extinct",
+    "start": 21.22,
+    "end": 21.46
+  },
+  {
+    "w": "twice",
+    "start": 21.46,
+    "end": 21.84
+  },
+  {
+    "w": "they",
+    "start": 22.2,
+    "end": 22.26
+  },
+  {
+    "w": "vanished",
+    "start": 22.26,
+    "end": 22.46
+  },
+  {
+    "w": "until",
+    "start": 22.46,
+    "end": 22.74
+  },
+  {
+    "w": "1981",
+    "start": 22.74,
+    "end": 23.28
+  },
+  {
+    "w": "when",
+    "start": 23.54,
+    "end": 23.7
+  },
+  {
+    "w": "a",
+    "start": 23.7,
+    "end": 23.74
+  },
+  {
+    "w": "Wyoming",
+    "start": 23.74,
+    "end": 23.96
+  },
+  {
+    "w": "ranch",
+    "start": 23.96,
+    "end": 24.2
+  },
+  {
+    "w": "dog",
+    "start": 24.2,
+    "end": 24.4
+  },
+  {
+    "w": "named",
+    "start": 24.4,
+    "end": 24.58
+  },
+  {
+    "w": "Shep",
+    "start": 24.58,
+    "end": 24.82
+  },
+  {
+    "w": "carried",
+    "start": 24.82,
+    "end": 25.12
+  },
+  {
+    "w": "one",
+    "start": 25.12,
+    "end": 25.26
+  },
+  {
+    "w": "home",
+    "start": 25.26,
+    "end": 25.42
+  },
+  {
+    "w": "Biologists",
+    "start": 25.42,
+    "end": 26.04
+  },
+  {
+    "w": "found",
+    "start": 26.04,
+    "end": 26.3
+  },
+  {
+    "w": "a",
+    "start": 26.3,
+    "end": 26.42
+  },
+  {
+    "w": "hidden",
+    "start": 26.42,
+    "end": 26.58
+  },
+  {
+    "w": "colony",
+    "start": 26.58,
+    "end": 26.94
+  },
+  {
+    "w": "before",
+    "start": 26.94,
+    "end": 27.32
+  },
+  {
+    "w": "plague",
+    "start": 27.32,
+    "end": 27.62
+  },
+  {
+    "w": "and",
+    "start": 27.62,
+    "end": 27.84
+  },
+  {
+    "w": "distemper",
+    "start": 27.84,
+    "end": 28.14
+  },
+  {
+    "w": "nearly",
+    "start": 28.14,
+    "end": 28.54
+  },
+  {
+    "w": "wiped",
+    "start": 28.54,
+    "end": 28.78
+  },
+  {
+    "w": "it",
+    "start": 28.78,
+    "end": 28.86
+  },
+  {
+    "w": "out",
+    "start": 28.86,
+    "end": 28.98
+  },
+  {
+    "w": "By",
+    "start": 29.32,
+    "end": 29.34
+  },
+  {
+    "w": "1987",
+    "start": 29.34,
+    "end": 29.7
+  },
+  {
+    "w": "only",
+    "start": 30.32,
+    "end": 30.5
+  },
+  {
+    "w": "18",
+    "start": 30.5,
+    "end": 30.84
+  },
+  {
+    "w": "ferrets",
+    "start": 30.84,
+    "end": 31.1
+  },
+  {
+    "w": "survived",
+    "start": 31.1,
+    "end": 31.34
+  },
+  {
+    "w": "and",
+    "start": 31.34,
+    "end": 31.64
+  },
+  {
+    "w": "just",
+    "start": 31.64,
+    "end": 31.76
+  },
+  {
+    "w": "seven",
+    "start": 31.76,
+    "end": 32.02
+  },
+  {
+    "w": "ever",
+    "start": 32.02,
+    "end": 32.24
+  },
+  {
+    "w": "bred",
+    "start": 32.24,
+    "end": 32.4
+  },
+  {
+    "w": "From",
+    "start": 32.72,
+    "end": 32.8
+  },
+  {
+    "w": "those",
+    "start": 32.8,
+    "end": 32.9
+  },
+  {
+    "w": "seven",
+    "start": 32.9,
+    "end": 33.16
+  },
+  {
+    "w": "founders",
+    "start": 33.16,
+    "end": 33.46
+  },
+  {
+    "w": "over",
+    "start": 33.64,
+    "end": 33.76
+  },
+  {
+    "w": "10,000",
+    "start": 33.76,
+    "end": 34.34
+  },
+  {
+    "w": "kits",
+    "start": 34.34,
+    "end": 34.52
+  },
+  {
+    "w": "have",
+    "start": 34.52,
+    "end": 34.78
+  },
+  {
+    "w": "been",
+    "start": 34.78,
+    "end": 34.88
+  },
+  {
+    "w": "born",
+    "start": 34.88,
+    "end": 35.0
+  },
+  {
+    "w": "in",
+    "start": 35.0,
+    "end": 35.08
+  },
+  {
+    "w": "care",
+    "start": 35.08,
+    "end": 35.26
+  },
+  {
+    "w": "with",
+    "start": 35.26,
+    "end": 35.56
+  },
+  {
+    "w": "hundreds",
+    "start": 35.56,
+    "end": 35.74
+  },
+  {
+    "w": "back",
+    "start": 35.74,
+    "end": 35.96
+  },
+  {
+    "w": "in",
+    "start": 35.96,
+    "end": 36.08
+  },
+  {
+    "w": "the",
+    "start": 36.08,
+    "end": 36.16
+  },
+  {
+    "w": "wild",
+    "start": 36.16,
+    "end": 36.3
+  },
+  {
+    "w": "But",
+    "start": 36.58,
+    "end": 36.68
+  },
+  {
+    "w": "the",
+    "start": 36.68,
+    "end": 36.74
+  },
+  {
+    "w": "closest",
+    "start": 36.74,
+    "end": 36.9
+  },
+  {
+    "w": "call",
+    "start": 36.9,
+    "end": 37.1
+  },
+  {
+    "w": "belongs",
+    "start": 37.1,
+    "end": 37.4
+  },
+  {
+    "w": "to",
+    "start": 37.4,
+    "end": 37.52
+  },
+  {
+    "w": "the",
+    "start": 37.52,
+    "end": 37.58
+  },
+  {
+    "w": "Mauritius",
+    "start": 37.58,
+    "end": 37.94
+  },
+  {
+    "w": "kestrel",
+    "start": 37.94,
+    "end": 38.24
+  },
+  {
+    "w": "an",
+    "start": 38.24,
+    "end": 38.56
+  },
+  {
+    "w": "Indian",
+    "start": 38.56,
+    "end": 38.76
+  },
+  {
+    "w": "Ocean",
+    "start": 38.76,
+    "end": 38.94
+  },
+  {
+    "w": "falcon",
+    "start": 38.94,
+    "end": 39.18
+  },
+  {
+    "w": "In",
+    "start": 39.46,
+    "end": 39.56
+  },
+  {
+    "w": "1974",
+    "start": 39.56,
+    "end": 40.0
+  },
+  {
+    "w": "DDT",
+    "start": 40.46,
+    "end": 40.72
+  },
+  {
+    "w": "pesticides",
+    "start": 40.72,
+    "end": 40.94
+  },
+  {
+    "w": "and",
+    "start": 40.94,
+    "end": 41.38
+  },
+  {
+    "w": "invasive",
+    "start": 41.38,
+    "end": 41.62
+  },
+  {
+    "w": "predators",
+    "start": 41.62,
+    "end": 41.92
+  },
+  {
+    "w": "left",
+    "start": 41.92,
+    "end": 42.18
+  },
+  {
+    "w": "four",
+    "start": 42.18,
+    "end": 42.42
+  },
+  {
+    "w": "wild",
+    "start": 42.42,
+    "end": 42.62
+  },
+  {
+    "w": "birds",
+    "start": 42.62,
+    "end": 42.8
+  },
+  {
+    "w": "on",
+    "start": 42.8,
+    "end": 42.92
+  },
+  {
+    "w": "Earth",
+    "start": 42.92,
+    "end": 43.08
+  },
+  {
+    "w": "with",
+    "start": 43.26,
+    "end": 43.38
+  },
+  {
+    "w": "one",
+    "start": 43.38,
+    "end": 43.56
+  },
+  {
+    "w": "breeding",
+    "start": 43.56,
+    "end": 43.72
+  },
+  {
+    "w": "pair",
+    "start": 43.72,
+    "end": 43.88
+  },
+  {
+    "w": "Experts",
+    "start": 44.2,
+    "end": 44.48
+  },
+  {
+    "w": "declared",
+    "start": 44.48,
+    "end": 44.66
+  },
+  {
+    "w": "the",
+    "start": 44.66,
+    "end": 44.82
+  },
+  {
+    "w": "species",
+    "start": 44.82,
+    "end": 45.02
+  },
+  {
+    "w": "doomed",
+    "start": 45.02,
+    "end": 45.36
+  },
+  {
+    "w": "Instead",
+    "start": 45.66,
+    "end": 45.92
+  },
+  {
+    "w": "biologist",
+    "start": 46.16,
+    "end": 46.5
+  },
+  {
+    "w": "Carl",
+    "start": 46.5,
+    "end": 46.66
+  },
+  {
+    "w": "Jones",
+    "start": 46.66,
+    "end": 46.9
+  },
+  {
+    "w": "pulled",
+    "start": 46.9,
+    "end": 47.12
+  },
+  {
+    "w": "eggs",
+    "start": 47.12,
+    "end": 47.38
+  },
+  {
+    "w": "from",
+    "start": 47.38,
+    "end": 47.52
+  },
+  {
+    "w": "nests",
+    "start": 47.52,
+    "end": 47.8
+  },
+  {
+    "w": "hand-raised",
+    "start": 48.08,
+    "end": 48.34
+  },
+  {
+    "w": "chicks",
+    "start": 48.34,
+    "end": 48.5
+  },
+  {
+    "w": "and",
+    "start": 48.82,
+    "end": 48.86
+  },
+  {
+    "w": "built",
+    "start": 48.86,
+    "end": 49.0
+  },
+  {
+    "w": "predator-proof",
+    "start": 49.0,
+    "end": 49.34
+  },
+  {
+    "w": "boxes",
+    "start": 49.34,
+    "end": 49.58
+  },
+  {
+    "w": "Pulling",
+    "start": 49.96,
+    "end": 50.18
+  },
+  {
+    "w": "eggs",
+    "start": 50.18,
+    "end": 50.36
+  },
+  {
+    "w": "tricked",
+    "start": 50.36,
+    "end": 50.64
+  },
+  {
+    "w": "females",
+    "start": 50.64,
+    "end": 50.98
+  },
+  {
+    "w": "into",
+    "start": 50.98,
+    "end": 51.2
+  },
+  {
+    "w": "laying",
+    "start": 51.2,
+    "end": 51.36
+  },
+  {
+    "w": "more",
+    "start": 51.36,
+    "end": 51.5
+  },
+  {
+    "w": "In",
+    "start": 51.8,
+    "end": 51.9
+  },
+  {
+    "w": "one",
+    "start": 51.9,
+    "end": 52.02
+  },
+  {
+    "w": "decade",
+    "start": 52.02,
+    "end": 52.22
+  },
+  {
+    "w": "he",
+    "start": 52.22,
+    "end": 52.62
+  },
+  {
+    "w": "reared",
+    "start": 52.62,
+    "end": 52.86
+  },
+  {
+    "w": "and",
+    "start": 52.86,
+    "end": 52.9
+  },
+  {
+    "w": "released",
+    "start": 52.9,
+    "end": 53.14
+  },
+  {
+    "w": "over",
+    "start": 53.14,
+    "end": 53.34
+  },
+  {
+    "w": "300",
+    "start": 53.34,
+    "end": 53.7
+  },
+  {
+    "w": "captive-bred",
+    "start": 53.7,
+    "end": 54.16
+  },
+  {
+    "w": "birds",
+    "start": 54.16,
+    "end": 54.4
+  },
+  {
+    "w": "From",
+    "start": 54.7,
+    "end": 54.84
+  },
+  {
+    "w": "just",
+    "start": 54.84,
+    "end": 55.04
+  },
+  {
+    "w": "four",
+    "start": 55.04,
+    "end": 55.24
+  },
+  {
+    "w": "birds",
+    "start": 55.24,
+    "end": 55.46
+  },
+  {
+    "w": "the",
+    "start": 55.68,
+    "end": 55.76
+  },
+  {
+    "w": "population",
+    "start": 55.76,
+    "end": 56.06
+  },
+  {
+    "w": "climbed",
+    "start": 56.06,
+    "end": 56.34
+  },
+  {
+    "w": "back",
+    "start": 56.34,
+    "end": 56.58
+  },
+  {
+    "w": "to",
+    "start": 56.58,
+    "end": 56.72
+  },
+  {
+    "w": "around",
+    "start": 56.72,
+    "end": 56.86
+  },
+  {
+    "w": "400",
+    "start": 56.86,
+    "end": 57.22
+  },
+  {
+    "w": "And",
+    "start": 57.48,
+    "end": 57.6
+  },
+  {
+    "w": "every",
+    "start": 57.6,
+    "end": 57.76
+  },
+  {
+    "w": "survivor",
+    "start": 57.76,
+    "end": 58.02
+  },
+  {
+    "w": "owes",
+    "start": 58.02,
+    "end": 58.38
+  },
+  {
+    "w": "its",
+    "start": 58.38,
+    "end": 58.52
+  },
+  {
+    "w": "life",
+    "start": 58.52,
+    "end": 58.78
+  },
+  {
+    "w": "to",
+    "start": 58.78,
+    "end": 59.02
+  },
+  {
+    "w": "one",
+    "start": 59.02,
+    "end": 59.26
+  },
+  {
+    "w": "stubborn",
+    "start": 59.26,
+    "end": 59.44
+  },
+  {
+    "w": "team",
+    "start": 59.44,
+    "end": 59.66
+  }
+]

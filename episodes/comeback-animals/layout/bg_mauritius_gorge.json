@@ -1,0 +1,80 @@
+{
+  "source": "assets/kestrel/bg/bg_mauritius_gorge.jpg",
+  "image": "layout/bg/bg_mauritius_gorge.jpg",
+  "size": [
+    1080,
+    1920
+  ],
+  "crop": [
+    573,
+    0,
+    693,
+    1232
+  ],
+  "horizon_y": 360,
+  "ground": [
+    [
+      [
+        0,
+        1180
+      ],
+      [
+        320,
+        1140
+      ],
+      [
+        680,
+        1210
+      ],
+      [
+        1080,
+        1320
+      ]
+    ],
+    [
+      [
+        0,
+        880
+      ],
+      [
+        420,
+        940
+      ],
+      [
+        860,
+        860
+      ],
+      [
+        1080,
+        900
+      ]
+    ]
+  ],
+  "perches": [
+    [
+      320,
+      1140
+    ],
+    [
+      540,
+      1180
+    ],
+    [
+      840,
+      1250
+    ]
+  ],
+  "scale": [
+    {
+      "x": 540,
+      "y": 700,
+      "px_per_m": 40
+    },
+    {
+      "x": 540,
+      "y": 1180,
+      "px_per_m": 120
+    }
+  ],
+  "notes": "Aerial overlook of lush green Mauritius mountain gorge (upscaled 1.56x with LANCZOS). Best for flying/blurred-BG shots."
+}

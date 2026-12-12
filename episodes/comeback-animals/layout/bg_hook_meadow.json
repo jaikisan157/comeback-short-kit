@@ -1,0 +1,95 @@
+{
+  "source": "assets/kestrel/bg/bg_hook_meadow.jpg",
+  "image": "layout/bg/bg_hook_meadow.jpg",
+  "size": [
+    1080,
+    1920
+  ],
+  "crop": [
+    300,
+    0,
+    1664,
+    2959
+  ],
+  "horizon_y": 880,
+  "ground": [
+    [
+      [
+        0,
+        880
+      ],
+      [
+        1080,
+        880
+      ],
+      [
+        1080,
+        1920
+      ],
+      [
+        0,
+        1920
+      ]
+    ],
+    [
+      [
+        0,
+        1140
+      ],
+      [
+        1080,
+        1140
+      ]
+    ],
+    [
+      [
+        0,
+        1440
+      ],
+      [
+        1080,
+        1440
+      ]
+    ]
+  ],
+  "perches": [
+    [
+      360,
+      1340
+    ],
+    [
+      740,
+      1460
+    ],
+    [
+      540,
+      1280
+    ],
+    [
+      220,
+      1160
+    ],
+    [
+      860,
+      1180
+    ]
+  ],
+  "scale": [
+    {
+      "x": 540,
+      "y": 900,
+      "px_per_m": 60
+    },
+    {
+      "x": 540,
+      "y": 1180,
+      "px_per_m": 260
+    },
+    {
+      "x": 540,
+      "y": 1440,
+      "px_per_m": 580
+    }
+  ],
+  "notes": "Bright green meadow with blue sky and puffy clouds. Rolling hill crest horizon at y=880; clean foreground grass for hero trio."
+}
